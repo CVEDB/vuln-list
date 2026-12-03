@@ -55,7 +55,6 @@
       "GHSA-6h2x-m376-mqjq",
       "GHSA-6w3j-5fw6-r9vr",
       "GHSA-gg4h-3hg2-grpc",
-      "GHSA-mrx9-2rrp-rhpx",
       "GHSA-q7cg-457f-vx79"
     ],
     "4.4.0.1-r0": [
@@ -75,6 +74,10 @@
       "CVE-2026-126066",
       "GHSA-474x-hrwr-fgx4",
       "GHSA-fc5q-39xc-vjpf"
+    ],
+    "4.4.1-r1": [
+      "CVE-2026-140242",
+      "GHSA-ph3c-p786-j4rp"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",

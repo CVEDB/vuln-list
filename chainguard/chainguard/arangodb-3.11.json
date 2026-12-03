@@ -3,7 +3,9 @@
   "secfixes": {
     "0": [
       "CVE-2026-118764",
-      "GHSA-g3hv-75wg-m249"
+      "CVE-2026-137199",
+      "GHSA-g3hv-75wg-m249",
+      "GHSA-ghv9-86vm-4v8m"
     ],
     "3.11.14-r3": [
       "CVE-2025-5889",
@@ -223,15 +225,11 @@
       "GHSA-3g43-6gmg-66jw",
       "GHSA-3p68-rc4w-qgx5",
       "GHSA-42h9-826w-cgv3",
-      "GHSA-4ww2-rjh2-xpv9",
       "GHSA-5c9x-8gcm-mpgx",
       "GHSA-62hf-57xw-28j9",
       "GHSA-6chq-wfr3-2hj9",
       "GHSA-7q8q-rj6j-mhjq",
       "GHSA-898c-q2cr-xwhg",
-      "GHSA-9wx3-p993-35vp",
-      "GHSA-f2r5-pqh9-r8f8",
-      "GHSA-fq2j-3j99-rx65",
       "GHSA-fvcv-3m26-pcqx",
       "GHSA-hfxv-24rg-xrqf",
       "GHSA-j5f8-grm9-p9fc",
@@ -449,6 +447,7 @@
       "CVE-2026-119188",
       "CVE-2026-119190",
       "CVE-2026-85393",
+      "GHSA-2g46-22mc-6gwp",
       "GHSA-4487-j8r4-4g2f",
       "GHSA-4642-5mcj-2rqw",
       "GHSA-525v-9gp9-w22h",
