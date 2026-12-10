@@ -10,12 +10,14 @@
       "CVE-2026-71885",
       "CVE-2026-71888",
       "CVE-2026-71890",
+      "CVE-2026-78254",
       "GHSA-22wj-vf5f-wrvj",
       "GHSA-3p86-9955-h393",
       "GHSA-gx6w-fqg7-mc3p",
       "GHSA-j453-27jp-4cph",
       "GHSA-jc55-7frr-fv5r",
       "GHSA-jch3-5j66-88vx",
+      "GHSA-vjp4-m83c-mp26",
       "GHSA-wv7w-rj2x-556x",
       "GHSA-x7w3-c4mv-whm4"
     ],
@@ -116,6 +118,16 @@
     ],
     "8.14.7-r2": [
       "CVE-2026-110879"
+    ],
+    "8.14.8-r3": [
+      "CVE-2026-26032",
+      "CVE-2026-77185",
+      "CVE-2026-93994",
+      "CVE-2026-94029",
+      "GHSA-fj5v-qh2p-6v8f",
+      "GHSA-j482-hm6j-v5jj",
+      "GHSA-qc4p-9828-mv83",
+      "GHSA-v223-2p4c-wp64"
     ],
     "8.2.1-r1": [
       "CVE-2020-8908",

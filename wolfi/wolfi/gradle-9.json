@@ -6,9 +6,11 @@
       "CVE-2026-71885",
       "CVE-2026-71888",
       "CVE-2026-71890",
+      "CVE-2026-78254",
       "GHSA-j453-27jp-4cph",
       "GHSA-jc55-7frr-fv5r",
       "GHSA-jch3-5j66-88vx",
+      "GHSA-vjp4-m83c-mp26",
       "GHSA-x7w3-c4mv-whm4"
     ],
     "9.0.0-r1": [
@@ -88,6 +90,17 @@
       "GHSA-frjj-v5w4-68pc",
       "GHSA-gggh-4cvh-v637",
       "GHSA-hqqj-v58h-gr7x"
+    ],
+    "9.9.3-r1": [
+      "CVE-2026-110879",
+      "CVE-2026-26032",
+      "CVE-2026-77185",
+      "CVE-2026-93994",
+      "CVE-2026-94029",
+      "GHSA-fj5v-qh2p-6v8f",
+      "GHSA-j482-hm6j-v5jj",
+      "GHSA-qc4p-9828-mv83",
+      "GHSA-v223-2p4c-wp64"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",
