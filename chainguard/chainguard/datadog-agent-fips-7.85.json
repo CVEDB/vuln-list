@@ -21,7 +21,8 @@
     ],
     "7.85.2-r0": [
       "CVE-2026-116587",
-      "GHSA-mgcc-cww5-fp2q"
+      "GHSA-mgcc-cww5-fp2q",
+      "GO-2026-6810"
     ],
     "7.85.2-r1": [
       "CVE-2026-116591",
@@ -50,6 +51,10 @@
       "CVE-2026-95839",
       "GHSA-vwhp-8p66-mq4f",
       "GO-2026-7007"
+    ],
+    "7.85.5-r4": [
+      "CVE-2026-140095",
+      "GHSA-3qgw-g8j9-rcg4"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",
