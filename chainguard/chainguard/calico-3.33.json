@@ -2,7 +2,17 @@
   "name": "calico-3.33",
   "secfixes": {
     "0": [
-      "GO-2026-5932"
+      "CVE-2026-97047",
+      "GO-2026-5932",
+      "GO-2026-7052"
+    ],
+    "3.33.1-r4": [
+      "CVE-2026-97044",
+      "GO-2026-7051"
+    ],
+    "3.33.1-r5": [
+      "CVE-2026-142234",
+      "GHSA-3fg3-jj4q-cfj4"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",
