@@ -1,0 +1,7 @@
+{
+  "name": "VulnList Security Advisory Portal",
+  "description": "Comprehensive vulnerability intelligence, CVE database browser, AlmaLinux security advisories tracker, and AI security analyzer.",
+  "permissions": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
