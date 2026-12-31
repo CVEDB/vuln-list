@@ -72,6 +72,9 @@
       "GHSA-7xcv-9qfj-9q57",
       "GHSA-j27v-m9ww-p89m",
       "GHSA-ppj6-m59w-vr92"
+    ],
+    "1.9.1-r5": [
+      "GHSA-x524-jrqf-vwq6"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",

@@ -46,6 +46,25 @@
       "GHSA-gf9w-p28v-g2cc",
       "GHSA-w9q8-q27m-pgqx",
       "GHSA-wh4r-fjr5-fj52"
+    ],
+    "4.14.12-r4": [
+      "CVE-2026-162250",
+      "CVE-2026-162251",
+      "CVE-2026-162252",
+      "GHSA-w7p6-25gg-jppr"
+    ],
+    "4.14.12-r5": [
+      "CVE-2026-159083",
+      "CVE-2026-159085",
+      "CVE-2026-161970",
+      "CVE-2026-162009",
+      "CVE-2026-162021",
+      "CVE-2026-162253",
+      "GHSA-2c5r-wgj8-9fr5",
+      "GHSA-2h56-6pjq-xv8m",
+      "GHSA-4fq2-59rh-c7cw",
+      "GHSA-6jp5-wpxx-g65c",
+      "GHSA-q375-c72j-q2hj"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",

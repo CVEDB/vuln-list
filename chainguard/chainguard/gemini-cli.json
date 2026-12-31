@@ -281,6 +281,10 @@
       "GHSA-pvqx-4ghw-x6gp",
       "GHSA-q375-c72j-q2hj",
       "GHSA-qx47-vpjg-465w"
+    ],
+    "0.74.1-r2": [
+      "CVE-2026-162274",
+      "CVE-2026-162277"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",

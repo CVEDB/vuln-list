@@ -617,6 +617,9 @@
     "24.6.1-r9": [
       "CVE-2025-4565",
       "GHSA-8qvm-5x2c-j2w7"
+    ],
+    "24.6.1-r90": [
+      "CVE-2026-162278"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",

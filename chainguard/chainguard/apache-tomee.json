@@ -96,6 +96,14 @@
       "GHSA-2w6h-6wr9-m5r8",
       "GHSA-f6r2-3pj4-jmqq",
       "GHSA-w9r8-5j45-v8mg"
+    ],
+    "10.3.0-r4": [
+      "CVE-2026-66142",
+      "CVE-2026-66143",
+      "CVE-2026-66144",
+      "GHSA-ghwq-2rg5-c7j8",
+      "GHSA-pjvp-v6mq-82xv",
+      "GHSA-vfqj-r56j-g77w"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",

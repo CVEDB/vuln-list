@@ -419,6 +419,9 @@
       "GHSA-gvm7-35px-v4r9",
       "GHSA-pvqx-4ghw-x6gp",
       "GHSA-qx47-vpjg-465w"
+    ],
+    "24.0.6-r9": [
+      "CVE-2026-162278"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",
