@@ -1,0 +1,31 @@
+{
+  "Class": "vulnerability",
+  "ID": "oval:com.microsoft.azurelinux:def:121643",
+  "Version": "0",
+  "Metadata": {
+    "Title": "CVE-2026-154165 affecting package expat for versions less than 2.10.0-4",
+    "Affected": {
+      "Family": "unix",
+      "Platform": "Azure Linux"
+    },
+    "Reference": {
+      "RefID": "CVE-2026-154165",
+      "RefURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-154165",
+      "Source": "CVE"
+    },
+    "Patchable": "true",
+    "AdvisoryDate": "2026-12-30T16:11:21Z",
+    "AdvisoryID": "121643",
+    "Severity": "High",
+    "Description": "CVE-2026-154165 affecting package expat for versions less than 2.10.0-4. A patched version of the package is available."
+  },
+  "Criteria": {
+    "Operator": "AND",
+    "Criterion": [
+      {
+        "Comment": "Package expat is earlier than 2.10.0-4, affected by CVE-2026-154165",
+        "TestRef": "oval:com.microsoft.azurelinux:tst:121643000"
+      }
+    ]
+  }
+}

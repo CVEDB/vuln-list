@@ -2,6 +2,102 @@
   "RpminfoTests": [
     {
       "Check": "at least one",
+      "Comment": "Package vim is earlier than 9.2.1611-1, affected by CVE-2026-160641",
+      "ID": "oval:com.microsoft.azurelinux:tst:124656000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:124656001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:124656002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package vim is earlier than 9.2.1611-1, affected by CVE-2026-160593",
+      "ID": "oval:com.microsoft.azurelinux:tst:124653000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:124653001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:124653002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package vim is earlier than 9.2.1611-1, affected by CVE-2026-160592",
+      "ID": "oval:com.microsoft.azurelinux:tst:124650000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:124650001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:124650002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package vim is earlier than 9.2.1611-1, affected by CVE-2026-160591",
+      "ID": "oval:com.microsoft.azurelinux:tst:124647000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:124647001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:124647002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package vim is earlier than 9.2.1611-1, affected by CVE-2026-160590",
+      "ID": "oval:com.microsoft.azurelinux:tst:124644000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:124644001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:124644002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package vim is earlier than 9.2.1611-1, affected by CVE-2026-160589",
+      "ID": "oval:com.microsoft.azurelinux:tst:124641000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:124641001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:124641002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package haproxy is earlier than 2.9.11-10, affected by CVE-2026-78120",
+      "ID": "oval:com.microsoft.azurelinux:tst:124608000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:124608001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:124608002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package krb5 is earlier than 1.21.3-10, affected by CVE-2026-144715",
+      "ID": "oval:com.microsoft.azurelinux:tst:124572000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:124572001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:124572002"
+      }
+    },
+    {
+      "Check": "at least one",
       "Comment": "Package kernel is earlier than 6.6.165.2-1, affected by CVE-2026-157518",
       "ID": "oval:com.microsoft.azurelinux:tst:123840000",
       "Version": "0",
@@ -46,6 +142,18 @@
       },
       "State": {
         "StateRef": "oval:com.microsoft.azurelinux:ste:123561002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package perl-Net-SSLeay is earlier than 1.92-7, affected by CVE-2026-92292",
+      "ID": "oval:com.microsoft.azurelinux:tst:123102000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:123102001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:123102002"
       }
     },
     {
@@ -394,6 +502,18 @@
       },
       "State": {
         "StateRef": "oval:com.microsoft.azurelinux:ste:122336002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package cloud-hypervisor is earlier than 52.0.187-3, affected by CVE-2026-149223",
+      "ID": "oval:com.microsoft.azurelinux:tst:122270000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:122270001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:122270002"
       }
     },
     {
@@ -1886,6 +2006,18 @@
     },
     {
       "Check": "at least one",
+      "Comment": "Package expat is earlier than 2.10.0-4, affected by CVE-2026-154165",
+      "ID": "oval:com.microsoft.azurelinux:tst:121643000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:121643001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:121643002"
+      }
+    },
+    {
+      "Check": "at least one",
       "Comment": "Package telegraf is earlier than 1.31.0-40, affected by CVE-2026-73521",
       "ID": "oval:com.microsoft.azurelinux:tst:121623000",
       "Version": "0",
@@ -2674,6 +2806,30 @@
       },
       "State": {
         "StateRef": "oval:com.microsoft.azurelinux:ste:121143002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package kata-containers-cc is earlier than 3.15.0.aks0-25, affected by CVE-2026-97044",
+      "ID": "oval:com.microsoft.azurelinux:tst:121140000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:121140001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:121140002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package kata-containers-cc is earlier than 3.15.0.aks0-25, affected by CVE-2026-97047",
+      "ID": "oval:com.microsoft.azurelinux:tst:121137000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:121137001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:121137002"
       }
     },
     {
@@ -3682,6 +3838,18 @@
       },
       "State": {
         "StateRef": "oval:com.microsoft.azurelinux:ste:120660002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package containerized-data-importer is earlier than 1.62.0-15, affected by CVE-2026-126533",
+      "ID": "oval:com.microsoft.azurelinux:tst:120651000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:120651001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:120651002"
       }
     },
     {
@@ -14162,6 +14330,18 @@
     },
     {
       "Check": "at least one",
+      "Comment": "Package kata-containers-cc is earlier than 3.15.0.aks0-25, affected by CVE-2026-135844",
+      "ID": "oval:com.microsoft.azurelinux:tst:116429000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:116429001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:116429002"
+      }
+    },
+    {
+      "Check": "at least one",
       "Comment": "Package icu is earlier than 72.1.0.3-3, affected by CVE-2026-137326",
       "ID": "oval:com.microsoft.azurelinux:tst:116420000",
       "Version": "0",
@@ -14182,6 +14362,18 @@
       },
       "State": {
         "StateRef": "oval:com.microsoft.azurelinux:ste:116417002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package containerized-data-importer is earlier than 1.62.0-15, affected by CVE-2026-135844",
+      "ID": "oval:com.microsoft.azurelinux:tst:116405000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:116405001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:116405002"
       }
     },
     {
@@ -14362,6 +14554,18 @@
       },
       "State": {
         "StateRef": "oval:com.microsoft.azurelinux:ste:116273002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package kata-containers-cc is earlier than 3.15.0.aks0-25, affected by CVE-2026-124851",
+      "ID": "oval:com.microsoft.azurelinux:tst:116264000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:116264001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:116264002"
       }
     },
     {
@@ -20542,6 +20746,42 @@
       },
       "State": {
         "StateRef": "oval:com.microsoft.azurelinux:ste:113191002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package kata-containers-cc is earlier than 3.15.0.aks0-25, affected by CVE-2026-123609",
+      "ID": "oval:com.microsoft.azurelinux:tst:113185000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:113185001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:113185002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package kata-containers-cc is earlier than 3.15.0.aks0-25, affected by CVE-2026-123613",
+      "ID": "oval:com.microsoft.azurelinux:tst:113182000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:113182001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:113182002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "Package kata-containers-cc is earlier than 3.15.0.aks0-25, affected by CVE-2026-123611",
+      "ID": "oval:com.microsoft.azurelinux:tst:113179000",
+      "Version": "0",
+      "Object": {
+        "ObjectRef": "oval:com.microsoft.azurelinux:obj:113179001"
+      },
+      "State": {
+        "StateRef": "oval:com.microsoft.azurelinux:ste:113179002"
       }
     },
     {

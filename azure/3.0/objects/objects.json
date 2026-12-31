@@ -1,6 +1,46 @@
 {
   "RpminfoObjects": [
     {
+      "ID": "oval:com.microsoft.azurelinux:obj:124656001",
+      "Version": "0",
+      "Name": "vim"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:124653001",
+      "Version": "0",
+      "Name": "vim"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:124650001",
+      "Version": "0",
+      "Name": "vim"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:124647001",
+      "Version": "0",
+      "Name": "vim"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:124644001",
+      "Version": "0",
+      "Name": "vim"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:124641001",
+      "Version": "0",
+      "Name": "vim"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:124608001",
+      "Version": "0",
+      "Name": "haproxy"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:124572001",
+      "Version": "0",
+      "Name": "krb5"
+    },
+    {
       "ID": "oval:com.microsoft.azurelinux:obj:123840001",
       "Version": "0",
       "Name": "kernel"
@@ -19,6 +59,11 @@
       "ID": "oval:com.microsoft.azurelinux:obj:123561001",
       "Version": "0",
       "Name": "kernel"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:123102001",
+      "Version": "0",
+      "Name": "perl-Net-SSLeay"
     },
     {
       "ID": "oval:com.microsoft.azurelinux:obj:122690001",
@@ -164,6 +209,11 @@
       "ID": "oval:com.microsoft.azurelinux:obj:122336001",
       "Version": "0",
       "Name": "php"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:122270001",
+      "Version": "0",
+      "Name": "cloud-hypervisor"
     },
     {
       "ID": "oval:com.microsoft.azurelinux:obj:122267001",
@@ -786,6 +836,11 @@
       "Name": "kernel"
     },
     {
+      "ID": "oval:com.microsoft.azurelinux:obj:121643001",
+      "Version": "0",
+      "Name": "expat"
+    },
+    {
       "ID": "oval:com.microsoft.azurelinux:obj:121623001",
       "Version": "0",
       "Name": "telegraf"
@@ -1114,6 +1169,16 @@
       "ID": "oval:com.microsoft.azurelinux:obj:121143001",
       "Version": "0",
       "Name": "kube-vip-cloud-provider"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:121140001",
+      "Version": "0",
+      "Name": "kata-containers-cc"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:121137001",
+      "Version": "0",
+      "Name": "kata-containers-cc"
     },
     {
       "ID": "oval:com.microsoft.azurelinux:obj:121128001",
@@ -1534,6 +1599,11 @@
       "ID": "oval:com.microsoft.azurelinux:obj:120660001",
       "Version": "0",
       "Name": "fluent-bit"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:120651001",
+      "Version": "0",
+      "Name": "containerized-data-importer"
     },
     {
       "ID": "oval:com.microsoft.azurelinux:obj:120645001",
@@ -5901,6 +5971,11 @@
       "Name": "librelp"
     },
     {
+      "ID": "oval:com.microsoft.azurelinux:obj:116429001",
+      "Version": "0",
+      "Name": "kata-containers-cc"
+    },
+    {
       "ID": "oval:com.microsoft.azurelinux:obj:116420001",
       "Version": "0",
       "Name": "icu"
@@ -5909,6 +5984,11 @@
       "ID": "oval:com.microsoft.azurelinux:obj:116417001",
       "Version": "0",
       "Name": "geos"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:116405001",
+      "Version": "0",
+      "Name": "containerized-data-importer"
     },
     {
       "ID": "oval:com.microsoft.azurelinux:obj:116402001",
@@ -5984,6 +6064,11 @@
       "ID": "oval:com.microsoft.azurelinux:obj:116273001",
       "Version": "0",
       "Name": "mysql"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:116264001",
+      "Version": "0",
+      "Name": "kata-containers-cc"
     },
     {
       "ID": "oval:com.microsoft.azurelinux:obj:116255001",
@@ -8559,6 +8644,21 @@
       "ID": "oval:com.microsoft.azurelinux:obj:113191001",
       "Version": "1",
       "Name": "kubevirt-openvmm"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:113185001",
+      "Version": "0",
+      "Name": "kata-containers-cc"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:113182001",
+      "Version": "0",
+      "Name": "kata-containers-cc"
+    },
+    {
+      "ID": "oval:com.microsoft.azurelinux:obj:113179001",
+      "Version": "0",
+      "Name": "kata-containers-cc"
     },
     {
       "ID": "oval:com.microsoft.azurelinux:obj:113173001",
