@@ -1,0 +1,25 @@
+{
+  "Identifier": "GHSA-r48v-r4vw-h9v8",
+  "PackageSlug": "go/github.com/gohugoio/hugo",
+  "Title": "Hugo: Build-host file disclosure through path traversal in vendored module metadata",
+  "Description": "A theme or module can ship a `_vendor/modules.txt` with an import path containing `..` segments. Hugo used this path as the module's root directory without checking that it stays inside `_vendor`, so a malicious theme can make Hugo treat any directory on the build host (up to `/`) as its module root and read files from it.",
+  "Date": "2026-12-01",
+  "Pubdate": "2026-12-01",
+  "AffectedRange": "\u003e=0.56.0 \u003c0.170.0",
+  "FixedVersions": [
+    "0.170.0"
+  ],
+  "AffectedVersions": "All versions starting from 0.56.0 before 0.170.0",
+  "NotImpacted": "All versions before 0.56.0, all versions starting from 0.170.0",
+  "Solution": "Upgrade to version 0.170.0 or above.",
+  "Urls": [
+    "https://github.com/advisories/GHSA-r48v-r4vw-h9v8",
+    "https://github.com/gohugoio/hugo/security/advisories/GHSA-r48v-r4vw-h9v8",
+    "https://github.com/gohugoio/hugo/pull/15564",
+    "https://github.com/gohugoio/hugo/commit/d41a8a196e6b2fd5e5aa886c790d6c679dd73be0",
+    "https://github.com/gohugoio/hugo/releases/tag/v0.170.0"
+  ],
+  "CvssV2": "",
+  "CvssV3": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+  "UUID": "cd321c91-1405-55d0-a7ce-e137f305852c"
+}

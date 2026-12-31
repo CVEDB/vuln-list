@@ -3,7 +3,7 @@
   "PackageSlug": "go/github.com/docker/docker",
   "Title": "Moby (Docker Engine) is vulnerable to Ambiguous OCI manifest parsing",
   "Description": "In the OCI Distribution Specification version 1.0.0 and prior and in the OCI Image Specification version 1.0.1 and prior, manifest and index documents are ambiguous without an accompanying Content-Type HTTP header.  Versions of Moby (Docker Engine) prior to 20.10.11 treat the Content-Type header as trusted and deserialize the document according to that header.  If the Content-Type header changed between pulls of the same ambiguous document (with the same digest), the document may be interpreted differently, meaning that the digest alone is insufficient to unambiguously identify the content of the image.",
-  "Date": "2024-06-10",
+  "Date": "2026-12-30",
   "Pubdate": "2024-06-10",
   "AffectedRange": "\u003c20.10.11",
   "FixedVersions": [
@@ -14,7 +14,9 @@
   "Solution": "Upgrade to version 20.10.11 or above.",
   "Urls": [
     "https://github.com/advisories/GHSA-xmmx-7jpf-fx42",
-    "https://github.com/moby/moby/security/advisories/GHSA-xmmx-7jpf-fx42"
+    "https://github.com/moby/moby/security/advisories/GHSA-xmmx-7jpf-fx42",
+    "https://docs.docker.com/engine/release-notes/20.10/#201011",
+    "https://github.com/moby/moby/releases/tag/v20.10.11"
   ],
   "CvssV2": "",
   "CvssV3": "",

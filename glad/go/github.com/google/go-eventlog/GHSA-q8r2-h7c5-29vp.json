@@ -1,0 +1,28 @@
+{
+  "Identifier": "GHSA-q8r2-h7c5-29vp",
+  "PackageSlug": "go/github.com/google/go-eventlog",
+  "Title": "Go Event Log: Denial of service through unknown event types",
+  "Description": "In github.com/google/go-eventlog/tcg, Event exposes UntrustedType, which returns the raw event type header from the TCG event log without verifying that the event data matches its digest. Callers that dispatch on Event.UntrustedType after ParseAndReplay can be tricked by a modified event type field for events whose digests are not verified against EventData.\n\n-Note: The listed fix addresses an attacker-controlled unknown event type causing recursion or panic and denial of service.",
+  "Date": "2026-12-01",
+  "Pubdate": "2026-12-01",
+  "AffectedRange": "\u003c0.0.3-0.20261001001437-1991f15bc4b0",
+  "FixedVersions": [
+    "0.0.3-0.20261001001437-1991f15bc4b0"
+  ],
+  "AffectedVersions": "All versions before 0.0.3-0.20261001001437-1991f15bc4b0",
+  "NotImpacted": "All versions starting from 0.0.3-0.20261001001437-1991f15bc4b0",
+  "Solution": "Upgrade to version 0.0.3-0.20261001001437-1991f15bc4b0 or above.",
+  "Urls": [
+    "https://github.com/advisories/GHSA-q8r2-h7c5-29vp",
+    "https://github.com/golang/vulndb/issues/6893",
+    "https://github.com/google/go-eventlog/pull/31",
+    "https://github.com/google/go-eventlog/pull/39",
+    "https://github.com/google/go-eventlog/commit/1991f15bc4b01cffc4e329e9e532c1ae930ae5aa",
+    "https://github.com/google/go-eventlog/commit/b0628052fd1b55164cbaec071b0fb83d379a40f2",
+    "https://bschaatsbergen.com/posts/attacking-rats-verifiers-through-the-tcg-event-log",
+    "https://github.com/google/go-eventlog/releases/tag/v0.0.3"
+  ],
+  "CvssV2": "",
+  "CvssV3": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "UUID": "8cd92a6d-dc1a-5692-a0d2-ea474ad11e9e"
+}

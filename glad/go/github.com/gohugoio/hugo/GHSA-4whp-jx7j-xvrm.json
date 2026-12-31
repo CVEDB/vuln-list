@@ -1,0 +1,25 @@
+{
+  "Identifier": "GHSA-4whp-jx7j-xvrm",
+  "PackageSlug": "go/github.com/gohugoio/hugo",
+  "Title": "Hugo highlight wrapperClass option allows stored cross-site scripting",
+  "Description": "The `wrapperClass` option of the built-in `highlight` shortcode (and the `transform.Highlight` template function) was written unescaped into the wrapping `\u003cdiv class=\"...\"\u003e`, allowing a content author to inject arbitrary HTML/JavaScript into the rendered page.",
+  "Date": "2026-12-01",
+  "Pubdate": "2026-12-01",
+  "AffectedRange": "\u003e=0.140.2 \u003c0.170.0",
+  "FixedVersions": [
+    "0.170.0"
+  ],
+  "AffectedVersions": "All versions starting from 0.140.2 before 0.170.0",
+  "NotImpacted": "All versions before 0.140.2, all versions starting from 0.170.0",
+  "Solution": "Upgrade to version 0.170.0 or above.",
+  "Urls": [
+    "https://github.com/advisories/GHSA-4whp-jx7j-xvrm",
+    "https://github.com/gohugoio/hugo/security/advisories/GHSA-4whp-jx7j-xvrm",
+    "https://github.com/gohugoio/hugo/pull/15564",
+    "https://github.com/gohugoio/hugo/commit/bdde5aa5155c6c349a743e71dc846bef754b6773",
+    "https://github.com/gohugoio/hugo/releases/tag/v0.170.0"
+  ],
+  "CvssV2": "",
+  "CvssV3": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+  "UUID": "ee5727d7-b79f-5e67-86f3-9e9c17fd0585"
+}
