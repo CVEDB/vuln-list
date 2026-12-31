@@ -23,6 +23,9 @@
     "8.0.38-r0": [
       "CVE-2026-118383",
       "GHSA-fjxh-6vgh-cx2c"
+    ],
+    "8.0.40-r3": [
+      "CVE-2026-162278"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",

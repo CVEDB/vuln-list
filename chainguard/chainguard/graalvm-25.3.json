@@ -9,6 +9,11 @@
       "GHSA-fc5q-39xc-vjpf",
       "GHSA-g3hv-75wg-m249"
     ],
+    "25.3.4.1-r10": [
+      "CVE-2026-144684",
+      "GHSA-67xj-gfww-g738",
+      "GHSA-73q4-x9m2-5h2r"
+    ],
     "25.3.4.1-r2": [
       "CVE-2026-114938",
       "GHSA-6g7j-4xh3-xq2q"

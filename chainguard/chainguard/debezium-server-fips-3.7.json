@@ -22,6 +22,10 @@
     ],
     "3.7.1-r6": [
       "GHSA-x524-jrqf-vwq6"
+    ],
+    "3.7.1-r7": [
+      "CVE-2026-9563",
+      "GHSA-q86x-4w7f-8hrm"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",

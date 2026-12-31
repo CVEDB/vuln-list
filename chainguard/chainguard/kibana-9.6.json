@@ -51,6 +51,9 @@
       "GHSA-j9p8-jr9h-jf4f",
       "GHSA-q5xr-2c22-5qfr",
       "GHSA-v27q-xm59-5w47"
+    ],
+    "9.6.0-r9": [
+      "CVE-2026-162278"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",

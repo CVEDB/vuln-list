@@ -140,6 +140,10 @@
       "GHSA-cfxw-4h78-h7fw",
       "GHSA-crjg-w57m-rqqf",
       "GHSA-mmwx-rj87-vfgr"
+    ],
+    "2.58.0-r3": [
+      "CVE-2026-84218",
+      "GHSA-c9ff-59g8-m36q"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",

@@ -627,6 +627,13 @@
       "CVE-2026-144776",
       "GHSA-9v68-h8q2-7w96",
       "GHSA-mc5p-3gj7-h877"
+    ],
+    "0.8.9-r4": [
+      "CVE-2026-162250",
+      "CVE-2026-162251",
+      "CVE-2026-162252",
+      "CVE-2026-162253",
+      "GHSA-w7p6-25gg-jppr"
     ]
   },
   "apkurl": "{{urlprefix}}/{{reponame}}/{{arch}}/{{pkg.name}}-{{pkg.ver}}.apk",
