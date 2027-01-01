@@ -68,7 +68,9 @@
   "CVE-2018-7225": {
     "fixed_version": "0.9.11+dfsg-1.1"
   },
-  "CVE-2019-15680": {},
+  "CVE-2019-15680": {
+    "fixed_version": "0.9.15+dfsg-1+deb13u2"
+  },
   "CVE-2019-15681": {
     "fixed_version": "0.9.12+dfsg-3"
   },
@@ -123,7 +125,9 @@
   "CVE-2026-157866": {
     "fixed_version": "0.9.15+dfsg-1+deb13u2+e1"
   },
-  "CVE-2026-162669": {},
+  "CVE-2026-162669": {
+    "fixed_version": "0.9.15+dfsg-1+deb13u2+e2"
+  },
   "CVE-2026-32853": {
     "fixed_version": "0.9.15+dfsg-1+deb13u1"
   },

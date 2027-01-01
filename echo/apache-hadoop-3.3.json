@@ -17,6 +17,9 @@
   "CVE-2025-27821": {
     "fixed_version": "3.3.6+e1"
   },
+  "CVE-2025-55163": {
+    "fixed_version": "3.3.6+e7"
+  },
   "CVE-2025-8916": {
     "fixed_version": "3.3.6+e5"
   },

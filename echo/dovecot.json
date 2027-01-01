@@ -159,6 +159,9 @@
   "CVE-2024-23185": {
     "fixed_version": "1:2.3.21.1+dfsg1-1"
   },
+  "CVE-2024-25584": {
+    "fixed_version": "1:2.4.1+dfsg1-1"
+  },
   "CVE-2025-30189": {
     "fixed_version": "1:2.4.1+dfsg1-6+deb13u1"
   },
