@@ -1,0 +1,184 @@
+{
+  "Title": "An update for scap-security-guide is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5977",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "scap-security-guide security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for scap-security-guide is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "The project\u0026apos;s aim is to make it as easy as possible to write new and maintain existing security content in all the commonly used formats. The security content can be used to scan bare-metal machines, virtual machines, virtual machine images (qcow2 and others), containers (including Docker) and container images.\n\nSecurity Fix(es):\n\nA flaw was found in scap-security-guide (ComplianceAsCode/content). The Ansible remediation playbooks for the accounts_users_home_files_ownership and accounts_users_home_files_groupownership rules use ansible.builtin.file with recurse: yes but without setting follow: false. Since Ansible defaults to following symlinks, the remediation follows symbolic links in user home directories into arbitrary system directories and recursively changes file ownership. A local low priviledged attacker or user can exploit this by creating a symbolic link in their home directory pointing to a system directory such as /etc. When Ansible remediation runs as root, it follows the symlink and recursively changes ownership of all files in the target directory to the attacker, resulting in a privilege escalation.(CVE-2026-96517)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for scap-security-guide is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4.\n\nopenEuler Security has rated this update as having a security impact of high. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "High",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "scap-security-guide",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "noarch",
+        "Productions": [
+          {
+            "ProductID": "scap-security-guide-0.1.68-13",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "scap-security-guide-0.1.68-13.oe2403sp1.noarch.rpm"
+          },
+          {
+            "ProductID": "scap-security-guide-doc-0.1.68-13",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "scap-security-guide-doc-0.1.68-13.oe2403sp1.noarch.rpm"
+          },
+          {
+            "ProductID": "scap-security-guide-0.1.68-13",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "scap-security-guide-0.1.68-13.oe2403sp3.noarch.rpm"
+          },
+          {
+            "ProductID": "scap-security-guide-doc-0.1.68-13",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "scap-security-guide-doc-0.1.68-13.oe2403sp3.noarch.rpm"
+          },
+          {
+            "ProductID": "scap-security-guide-0.1.68-13",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "scap-security-guide-0.1.68-13.oe2403sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "scap-security-guide-doc-0.1.68-13",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "scap-security-guide-doc-0.1.68-13.oe2403sp4.noarch.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "scap-security-guide-0.1.68-13",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "scap-security-guide-0.1.68-13.oe2403sp1.src.rpm"
+          },
+          {
+            "ProductID": "scap-security-guide-0.1.68-13",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "scap-security-guide-0.1.68-13.oe2403sp3.src.rpm"
+          },
+          {
+            "ProductID": "scap-security-guide-0.1.68-13",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "scap-security-guide-0.1.68-13.oe2403sp4.src.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5977"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-96517"
+    },
+    {
+      "URL": "https://nvd.nist.gov/vuln/detail/CVE-2026-96517"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-96517",
+      "Note": "A flaw was found in scap-security-guide (ComplianceAsCode/content). The Ansible remediation playbooks for the accounts_users_home_files_ownership and accounts_users_home_files_groupownership rules use ansible.builtin.file with recurse: yes but without setting follow: false. Since Ansible defaults to following symlinks, the remediation follows symbolic links in user home directories into arbitrary system directories and recursively changes file ownership. A local low priviledged attacker or user can exploit this by creating a symbolic link in their home directory pointing to a system directory such as /etc. When Ansible remediation runs as root, it follows the symlink and recursively changes ownership of all files in the target directory to the attacker, resulting in a privilege escalation.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "7.3",
+        "Vector": "AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "scap-security-guide security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5977"
+      }
+    }
+  ]
+}

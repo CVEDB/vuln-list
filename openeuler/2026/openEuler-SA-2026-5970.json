@@ -1,0 +1,541 @@
+{
+  "Title": "An update for krb5 is now available for openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5970",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "krb5 security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for krb5 is now available for openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "Kerberos is a network authentication protocol. It is designed to provide strong authentication for client/server applications by using secret-key cryptography.\n\nSecurity Fix(es):\n\nIn MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an unauthenticated attacker can crash the KDC by exhausting its stack, by using many padata elements in an AS-REQ.(CVE-2026-137717)\n\nIn MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker can exhaust the memory resources of a KDC via a single request, due to quadratic memory consumption in the process of looking for an alternate cross-realm TGS principal.(CVE-2026-144714)\n\nIn MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an attacker in possession of a two-component principal whose first component is a left substring of \"kiprop\" can authenticate to kadmind's iprop service as any client principal and obtain access to Kerberos database contents, including key data encrypted in the database master key.(CVE-2026-144716)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for krb5 is now available for master/openEuler-20.03-LTS-SP4/openEuler-22.03-LTS-SP4/openEuler-24.03-LTS-Next/openEuler-24.03-LTS-SP1/openEuler-24.03-LTS-SP3/openEuler-24.03-LTS-SP4.\n\nopenEuler Security has rated this update as having a security impact of high. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "High",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "krb5",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-22.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "openEuler-22.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "krb5-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-1.21.2-27.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-client-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-client-1.21.2-27.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-debuginfo-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-debuginfo-1.21.2-27.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-debugsource-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-debugsource-1.21.2-27.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-devel-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-devel-1.21.2-27.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-libs-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-libs-1.21.2-27.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-server-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-server-1.21.2-27.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-1.19.2-37.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-client-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-client-1.19.2-37.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-debuginfo-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-debuginfo-1.19.2-37.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-debugsource-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-debugsource-1.19.2-37.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-devel-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-devel-1.19.2-37.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-libs-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-libs-1.19.2-37.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-server-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-server-1.19.2-37.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-1.21.2-27.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-client-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-client-1.21.2-27.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-debuginfo-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-debuginfo-1.21.2-27.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-debugsource-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-debugsource-1.21.2-27.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-devel-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-devel-1.21.2-27.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-libs-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-libs-1.21.2-27.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-server-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-server-1.21.2-27.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-1.21.2-27.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-client-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-client-1.21.2-27.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-debuginfo-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-debuginfo-1.21.2-27.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-debugsource-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-debugsource-1.21.2-27.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-devel-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-devel-1.21.2-27.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-libs-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-libs-1.21.2-27.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "krb5-server-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-server-1.21.2-27.oe2403sp3.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "krb5-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-1.21.2-27.oe2403sp4.src.rpm"
+          },
+          {
+            "ProductID": "krb5-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-1.19.2-37.oe2203sp4.src.rpm"
+          },
+          {
+            "ProductID": "krb5-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-1.21.2-27.oe2403sp1.src.rpm"
+          },
+          {
+            "ProductID": "krb5-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-1.21.2-27.oe2403sp3.src.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "krb5-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-1.21.2-27.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-client-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-client-1.21.2-27.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-debuginfo-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-debuginfo-1.21.2-27.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-debugsource-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-debugsource-1.21.2-27.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-devel-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-devel-1.21.2-27.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-libs-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-libs-1.21.2-27.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-server-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-server-1.21.2-27.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-1.19.2-37.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-client-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-client-1.19.2-37.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-debuginfo-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-debuginfo-1.19.2-37.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-debugsource-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-debugsource-1.19.2-37.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-devel-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-devel-1.19.2-37.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-libs-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-libs-1.19.2-37.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-server-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-server-1.19.2-37.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-1.21.2-27.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-client-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-client-1.21.2-27.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-debuginfo-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-debuginfo-1.21.2-27.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-debugsource-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-debugsource-1.21.2-27.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-devel-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-devel-1.21.2-27.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-libs-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-libs-1.21.2-27.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-server-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-server-1.21.2-27.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-1.21.2-27.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-client-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-client-1.21.2-27.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-debuginfo-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-debuginfo-1.21.2-27.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-debugsource-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-debugsource-1.21.2-27.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-devel-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-devel-1.21.2-27.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-libs-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-libs-1.21.2-27.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "krb5-server-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-server-1.21.2-27.oe2403sp3.x86_64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "noarch",
+        "Productions": [
+          {
+            "ProductID": "krb5-help-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "krb5-help-1.21.2-27.oe2403sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "krb5-help-1.19.2-37",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "krb5-help-1.19.2-37.oe2203sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "krb5-help-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "krb5-help-1.21.2-27.oe2403sp1.noarch.rpm"
+          },
+          {
+            "ProductID": "krb5-help-1.21.2-27",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "krb5-help-1.21.2-27.oe2403sp3.noarch.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5970"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-144716"
+    },
+    {
+      "URL": "https://nvd.nist.gov/vuln/detail/CVE-2026-144716"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-137717",
+      "Note": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an unauthenticated attacker can crash the KDC by exhausting its stack, by using many padata elements in an AS-REQ.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "8.6",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "krb5 security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5970"
+      }
+    },
+    {
+      "CVE": "CVE-2026-144714",
+      "Note": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker can exhaust the memory resources of a KDC via a single request, due to quadratic memory consumption in the process of looking for an alternate cross-realm TGS principal.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "8.6",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "krb5 security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5970"
+      }
+    },
+    {
+      "CVE": "CVE-2026-144716",
+      "Note": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an attacker in possession of a two-component principal whose first component is a left substring of \"kiprop\" can authenticate to kadmind's iprop service as any client principal and obtain access to Kerberos database contents, including key data encrypted in the database master key.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "6.3",
+        "Vector": "AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "krb5 security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5970"
+      }
+    }
+  ]
+}

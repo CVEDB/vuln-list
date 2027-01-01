@@ -1,0 +1,930 @@
+{
+  "Title": "An update for trafficserver is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5983",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "trafficserver security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for trafficserver is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "Apache Traffic Server is an OpenSource HTTP / HTTPS / HTTP/2 / QUIC reverse, forward and transparent proxy and cache.\n\nSecurity Fix(es):\n\nApache Traffic Server's lua plugin can read past a URL buffer in ts.fetch, resume a coroutine without the Lua VM lock in ts.host_lookup, and pass logged strings as a printf format in ts.log.object_write.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150522)\n\nApache Traffic Server's ESI plugin trusts unchecked length prefixes and performs misaligned stores when it packs and unpacks cached ESI parse nodes, which can cause out-of-bounds reads or crash the process.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150524)\n\nApache Traffic Server's authproxy plugin serves protected content without authorization when the request is an internal transaction, such as a plugin subrequest.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150525)\n\nApache Traffic Server's cachekey plugin lets a client cause cache key collisions across hosts and paths by sending a Host header with percent-encoded delimiters when the canonical prefix is in use.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150527)\n\nApache Traffic Server writes the client TLS SNI to the access log without escaping, which allows forged or split log records.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150530)\n\nApache Traffic Server can overflow a stack buffer when caching an oversized OCSP response with OCSP stapling enabled.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150531)\n\nApache Traffic Server's experimental stek_share plugin can overflow memory when an authenticated Raft peer sends a log entry or snapshot with an oversized length prefix.\n\n\n\nThis issue affects Apache Traffic Server: from 9.2.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150534)\n\nApache Traffic Server's uri_signing plugin chooses the token verification key from the unverified issuer claim, which lets a holder of one configured issuer's key forge tokens for another.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150535)\n\nApache Traffic Server treats a header name that collides with a well-known header's FNV-1a hash and length as that header, allowing request smuggling.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150536)\n\nApache Traffic Server accepts an origin certificate whose DNS subjectAltName does not match the origin name if its Common Name matches.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150537)\n\nApache Traffic Server can crash when a pooled server session migrates between threads, because EventIO dereferences an event loop that has already been cleared.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150539)\n\nApache Traffic Server can crash when it follows an origin redirect for a POST request with proxy.config.http.redirect_use_orig_cache_key enabled.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150540)\n\nApache Traffic Server can apply an outbound address or port that a plugin set for one request to later requests on the same HTTP/1 keep-alive client connection.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, 10.2.0.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.1, which fix the issue.(CVE-2026-150542)\n\nApache Traffic Server lets an HTTP/2 client send DATA beyond the advertised connection window when proxy.config.http2.initial_window_size_in is set below 65,535.\n\n\n\nThis issue affects Apache Traffic Server: from 9.2.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150545)\n\nApache Traffic Server's ESI plugin lets ESI markup read a client's non-Cookie request headers through HTTP_HEADER variables and send them to another host in an include URL.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150546)\n\nApache Traffic Server's experimental mp4 plugin overflows a stack buffer on 9.x, and reads past it into the rewritten request URL on 10.x, when a client sends a query string longer than about 1 KB.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150547)\n\nApache Traffic Server treats a request with two Transfer-Encoding: chunked field lines as bodyless, so the body is parsed as further requests on the same connection.\n\n\n\nThis issue affects Apache Traffic Server: from 9.2.15 through 9.2.16, from 10.1.4 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150577)\n\nApache Traffic Server's regex_remap plugin lets a client redirect a request to an arbitrary host when a substitution places a capture directly after the origin host or port.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150578)\n\nApache Traffic Server's default redirect.actions policy treats some addresses that reach the local host or internal networks as routable, including 0.0.0.0/8 and IPv4-mapped IPv6 addresses such as ::ffff:127.0.0.1, so redirect following can reach internal services.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150579)\n\nApache Traffic Server's ip_allow method ACLs can be bypassed: denied methods sent in lower or mixed case, nonstandard methods under deny-only or deny-all rules, and well-known non-method tokens sent as the method can reach the origin despite the configured deny or allow list.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-150582)\n\nApache Traffic Server's host and IP address parsing can exhaust a worker thread's stack with an oversized Host when header size limits are raised, and reads past the end of an address string when parsing its port.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.(CVE-2026-63715)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for trafficserver is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4.\n\nopenEuler Security has rated this update as having a security impact of critical. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "Critical",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "trafficserver",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "trafficserver-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "trafficserver-9.2.17-1.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-debuginfo-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "trafficserver-debuginfo-9.2.17-1.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-debugsource-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "trafficserver-debugsource-9.2.17-1.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-devel-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "trafficserver-devel-9.2.17-1.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-perl-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "trafficserver-perl-9.2.17-1.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "trafficserver-9.2.17-1.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-debuginfo-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "trafficserver-debuginfo-9.2.17-1.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-debugsource-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "trafficserver-debugsource-9.2.17-1.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-devel-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "trafficserver-devel-9.2.17-1.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-perl-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "trafficserver-perl-9.2.17-1.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "trafficserver-9.2.17-1.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-debuginfo-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "trafficserver-debuginfo-9.2.17-1.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-debugsource-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "trafficserver-debugsource-9.2.17-1.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-devel-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "trafficserver-devel-9.2.17-1.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-perl-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "trafficserver-perl-9.2.17-1.oe2403sp4.x86_64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "trafficserver-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "trafficserver-9.2.17-1.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-debuginfo-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "trafficserver-debuginfo-9.2.17-1.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-debugsource-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "trafficserver-debugsource-9.2.17-1.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-devel-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "trafficserver-devel-9.2.17-1.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-perl-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "trafficserver-perl-9.2.17-1.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "trafficserver-9.2.17-1.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-debuginfo-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "trafficserver-debuginfo-9.2.17-1.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-debugsource-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "trafficserver-debugsource-9.2.17-1.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-devel-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "trafficserver-devel-9.2.17-1.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-perl-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "trafficserver-perl-9.2.17-1.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "trafficserver-9.2.17-1.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-debuginfo-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "trafficserver-debuginfo-9.2.17-1.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-debugsource-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "trafficserver-debugsource-9.2.17-1.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-devel-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "trafficserver-devel-9.2.17-1.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "trafficserver-perl-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "trafficserver-perl-9.2.17-1.oe2403sp4.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "trafficserver-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "trafficserver-9.2.17-1.oe2403sp1.src.rpm"
+          },
+          {
+            "ProductID": "trafficserver-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "trafficserver-9.2.17-1.oe2403sp3.src.rpm"
+          },
+          {
+            "ProductID": "trafficserver-9.2.17-1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "trafficserver-9.2.17-1.oe2403sp4.src.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-63715"
+    },
+    {
+      "URL": "https://nvd.nist.gov/vuln/detail/CVE-2026-63715"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-150522",
+      "Note": "Apache Traffic Server's lua plugin can read past a URL buffer in ts.fetch, resume a coroutine without the Lua VM lock in ts.host_lookup, and pass logged strings as a printf format in ts.log.object_write.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "7.7",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150524",
+      "Note": "Apache Traffic Server's ESI plugin trusts unchecked length prefixes and performs misaligned stores when it packs and unpacks cached ESI parse nodes, which can cause out-of-bounds reads or crash the process.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "8.9",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150525",
+      "Note": "Apache Traffic Server's authproxy plugin serves protected content without authorization when the request is an internal transaction, such as a plugin subrequest.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.9",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150527",
+      "Note": "Apache Traffic Server's cachekey plugin lets a client cause cache key collisions across hosts and paths by sending a Host header with percent-encoded delimiters when the canonical prefix is in use.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "6.8",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:H/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150530",
+      "Note": "Apache Traffic Server writes the client TLS SNI to the access log without escaping, which allows forged or split log records.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Low"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "3.7",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150531",
+      "Note": "Apache Traffic Server can overflow a stack buffer when caching an oversized OCSP response with OCSP stapling enabled.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "8.1",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150534",
+      "Note": "Apache Traffic Server's experimental stek_share plugin can overflow memory when an authenticated Raft peer sends a log entry or snapshot with an oversized length prefix.\n\n\n\nThis issue affects Apache Traffic Server: from 9.2.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "8.8",
+        "Vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150535",
+      "Note": "Apache Traffic Server's uri_signing plugin chooses the token verification key from the unverified issuer claim, which lets a holder of one configured issuer's key forge tokens for another.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "7.5",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150536",
+      "Note": "Apache Traffic Server treats a header name that collides with a well-known header's FNV-1a hash and length as that header, allowing request smuggling.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Critical"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "9.3",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150537",
+      "Note": "Apache Traffic Server accepts an origin certificate whose DNS subjectAltName does not match the origin name if its Common Name matches.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "7.4",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150539",
+      "Note": "Apache Traffic Server can crash when a pooled server session migrates between threads, because EventIO dereferences an event loop that has already been cleared.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.9",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150540",
+      "Note": "Apache Traffic Server can crash when it follows an origin redirect for a POST request with proxy.config.http.redirect_use_orig_cache_key enabled.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.9",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150542",
+      "Note": "Apache Traffic Server can apply an outbound address or port that a plugin set for one request to later requests on the same HTTP/1 keep-alive client connection.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, 10.2.0.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.1, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "4.8",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150545",
+      "Note": "Apache Traffic Server lets an HTTP/2 client send DATA beyond the advertised connection window when proxy.config.http2.initial_window_size_in is set below 65,535.\n\n\n\nThis issue affects Apache Traffic Server: from 9.2.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.3",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150546",
+      "Note": "Apache Traffic Server's ESI plugin lets ESI markup read a client's non-Cookie request headers through HTTP_HEADER variables and send them to another host in an include URL.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Low"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "3.1",
+        "Vector": "AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150547",
+      "Note": "Apache Traffic Server's experimental mp4 plugin overflows a stack buffer on 9.x, and reads past it into the rewritten request URL on 10.x, when a client sends a query string longer than about 1 KB.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "8.2",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150577",
+      "Note": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked field lines as bodyless, so the body is parsed as further requests on the same connection.\n\n\n\nThis issue affects Apache Traffic Server: from 9.2.15 through 9.2.16, from 10.1.4 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Critical"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "10.0",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150578",
+      "Note": "Apache Traffic Server's regex_remap plugin lets a client redirect a request to an arbitrary host when a substitution places a capture directly after the origin host or port.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "7.5",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150579",
+      "Note": "Apache Traffic Server's default redirect.actions policy treats some addresses that reach the local host or internal networks as routable, including 0.0.0.0/8 and IPv4-mapped IPv6 addresses such as ::ffff:127.0.0.1, so redirect following can reach internal services.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "7.5",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-150582",
+      "Note": "Apache Traffic Server's ip_allow method ACLs can be bypassed: denied methods sent in lower or mixed case, nonstandard methods under deny-only or deny-all rules, and well-known non-method tokens sent as the method can reach the origin despite the configured deny or allow list.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "8.6",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    },
+    {
+      "CVE": "CVE-2026-63715",
+      "Note": "Apache Traffic Server's host and IP address parsing can exhaust a worker thread's stack with an oversized Host when header size limits are raised, and reads past the end of an address string when parsing its port.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.9",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "trafficserver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5983"
+      }
+    }
+  ]
+}

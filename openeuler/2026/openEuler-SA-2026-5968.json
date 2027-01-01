@@ -1,0 +1,205 @@
+{
+  "Title": "An update for jgroups is now available for openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5968",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "jgroups security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for jgroups is now available for openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "JGroups is a toolkit for reliable messaging. It can be used to create clusters whose nodes can send messages to each other. The main features include: Cluster creation and deletion. Cluster nodes can be spread across LANs or WANs Joining and leaving of clusters Membership detection and notification about joined/left/crashed cluster nodes Detection and removal of crashed nodes Sending and receiving of node-to-cluster messages (point-to-multipoint) Sending and receiving of node-to-node messages (point-to-point)\n\nSecurity Fix(es):\n\nA flaw was found in org.jgroups:jgroups. The X509Token authentication protocol uses a shared Cipher instance without synchronization, which can produce incorrect decryption results when multiple members join concurrently. Join tokens are not bound to a nonce, timestamp, or sender address, so a captured AUTH message can be replayed to impersonate a cluster member, and decrypted secrets are compared case-insensitively while RSA (PKCS#1 v1.5) is used by default. Exploitation requires AUTH to be explicitly configured with X509Token without transport-layer encryption.(CVE-2026-152760)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for jgroups is now available for master/openEuler-20.03-LTS-SP4/openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3.\n\nopenEuler Security has rated this update as having a security impact of high. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "High",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "jgroups",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-22.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "openEuler-22.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "noarch",
+        "Productions": [
+          {
+            "ProductID": "jgroups-3.6.10-10",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "jgroups-3.6.10-10.oe2403sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "jgroups-help-3.6.10-10",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "jgroups-help-3.6.10-10.oe2403sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "jgroups-3.6.10-10",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "jgroups-3.6.10-10.oe2203sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "jgroups-help-3.6.10-10",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "jgroups-help-3.6.10-10.oe2203sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "jgroups-3.6.10-10",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "jgroups-3.6.10-10.oe2403sp1.noarch.rpm"
+          },
+          {
+            "ProductID": "jgroups-help-3.6.10-10",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "jgroups-help-3.6.10-10.oe2403sp1.noarch.rpm"
+          },
+          {
+            "ProductID": "jgroups-3.6.10-10",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "jgroups-3.6.10-10.oe2403sp3.noarch.rpm"
+          },
+          {
+            "ProductID": "jgroups-help-3.6.10-10",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "jgroups-help-3.6.10-10.oe2403sp3.noarch.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "jgroups-3.6.10-10",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "jgroups-3.6.10-10.oe2403sp4.src.rpm"
+          },
+          {
+            "ProductID": "jgroups-3.6.10-10",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "jgroups-3.6.10-10.oe2203sp4.src.rpm"
+          },
+          {
+            "ProductID": "jgroups-3.6.10-10",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "jgroups-3.6.10-10.oe2403sp1.src.rpm"
+          },
+          {
+            "ProductID": "jgroups-3.6.10-10",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "jgroups-3.6.10-10.oe2403sp3.src.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5968"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-152760"
+    },
+    {
+      "URL": "https://access.redhat.com/security/cve/CVE-2026-152760"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-152760",
+      "Note": "A flaw was found in org.jgroups:jgroups. The X509Token authentication protocol uses a shared Cipher instance without synchronization, which can produce incorrect decryption results when multiple members join concurrently. Join tokens are not bound to a nonce, timestamp, or sender address, so a captured AUTH message can be replayed to impersonate a cluster member, and decrypted secrets are compared case-insensitively while RSA (PKCS#1 v1.5) is used by default. Exploitation requires AUTH to be explicitly configured with X509Token without transport-layer encryption.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "7.7",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "jgroups security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5968"
+      }
+    }
+  ]
+}

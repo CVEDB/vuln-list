@@ -1,0 +1,331 @@
+{
+  "Title": "An update for accountsservice is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5921",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "accountsservice security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for accountsservice is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "AccountsService has been developed in and is used by the GNOME project but should be usable in other desktops. It is a young project and is being kept pliable to update to requirements as they arise.\n\nSecurity Fix(es):\n\nA flaw was found in accountsservice. An authenticated local user can exploit this vulnerability by submitting password data containing line break characters to the D-Bus (Desktop Bus) system service. Because the application fails to validate input before passing it to the underlying account management tool, the injected characters allow modifying password records for arbitrary accounts. This enables a local user to bypass authorization checks and escalate privileges to root.(CVE-2026-155683)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for accountsservice is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4.\n\nopenEuler Security has rated this update as having a security impact of high. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "High",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "accountsservice",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "accountsservice-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "accountsservice-23.13.9-6.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-debuginfo-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "accountsservice-debuginfo-23.13.9-6.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-debugsource-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "accountsservice-debugsource-23.13.9-6.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-devel-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "accountsservice-devel-23.13.9-6.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-libs-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "accountsservice-libs-23.13.9-6.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "accountsservice-23.13.9-6.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-debuginfo-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "accountsservice-debuginfo-23.13.9-6.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-debugsource-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "accountsservice-debugsource-23.13.9-6.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-devel-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "accountsservice-devel-23.13.9-6.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-libs-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "accountsservice-libs-23.13.9-6.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "accountsservice-23.13.9-6.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-debuginfo-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "accountsservice-debuginfo-23.13.9-6.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-debugsource-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "accountsservice-debugsource-23.13.9-6.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-devel-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "accountsservice-devel-23.13.9-6.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-libs-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "accountsservice-libs-23.13.9-6.oe2403sp4.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "accountsservice-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "accountsservice-23.13.9-6.oe2403sp1.src.rpm"
+          },
+          {
+            "ProductID": "accountsservice-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "accountsservice-23.13.9-6.oe2403sp3.src.rpm"
+          },
+          {
+            "ProductID": "accountsservice-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "accountsservice-23.13.9-6.oe2403sp4.src.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "accountsservice-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "accountsservice-23.13.9-6.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-debuginfo-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "accountsservice-debuginfo-23.13.9-6.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-debugsource-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "accountsservice-debugsource-23.13.9-6.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-devel-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "accountsservice-devel-23.13.9-6.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-libs-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "accountsservice-libs-23.13.9-6.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "accountsservice-23.13.9-6.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-debuginfo-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "accountsservice-debuginfo-23.13.9-6.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-debugsource-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "accountsservice-debugsource-23.13.9-6.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-devel-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "accountsservice-devel-23.13.9-6.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-libs-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "accountsservice-libs-23.13.9-6.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "accountsservice-23.13.9-6.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-debuginfo-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "accountsservice-debuginfo-23.13.9-6.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-debugsource-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "accountsservice-debugsource-23.13.9-6.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-devel-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "accountsservice-devel-23.13.9-6.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "accountsservice-libs-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "accountsservice-libs-23.13.9-6.oe2403sp4.x86_64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "noarch",
+        "Productions": [
+          {
+            "ProductID": "accountsservice-help-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "accountsservice-help-23.13.9-6.oe2403sp1.noarch.rpm"
+          },
+          {
+            "ProductID": "accountsservice-help-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "accountsservice-help-23.13.9-6.oe2403sp3.noarch.rpm"
+          },
+          {
+            "ProductID": "accountsservice-help-23.13.9-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "accountsservice-help-23.13.9-6.oe2403sp4.noarch.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5921"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-155683"
+    },
+    {
+      "URL": "https://bugzilla.redhat.com/show_bug.cgi?id=2602849"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-155683",
+      "Note": "A flaw was found in accountsservice. An authenticated local user can exploit this vulnerability by submitting password data containing line break characters to the D-Bus (Desktop Bus) system service. Because the application fails to validate input before passing it to the underlying account management tool, the injected characters allow modifying password records for arbitrary accounts. This enables a local user to bypass authorization checks and escalate privileges to root.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "7.3",
+        "Vector": "AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "accountsservice security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5921"
+      }
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "Title": "An update for qpdf is now available for openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5971",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "qpdf security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for qpdf is now available for openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "QPDF is a command-line program that does structural, content-preserving transformations on PDF files. It could have been called something like pdf-to-pdf. It also provides many useful capabilities to developers of PDF-producing software or for people who just want to look at the innards of a PDF file to learn more about how they work.\n\nSecurity Fix(es):\n\nqpdf before 12.4.3 contains a denial of service vulnerability in QPDF_linearization.cc that allows attackers to trigger huge memory allocations via unbounded shared object counts in hint tables. Attackers can supply a small crafted linearized PDF with large nshared_total or nshared_objects values and zero bit widths, causing multi-GiB allocations that crash qpdf --check or checkLinearization().(CVE-2026-147285)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for qpdf is now available for master/openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3.\n\nopenEuler Security has rated this update as having a security impact of medium. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "Medium",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "qpdf",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-22.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "openEuler-22.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "qpdf-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "qpdf-11.1.0-4.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debuginfo-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "qpdf-debuginfo-11.1.0-4.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debugsource-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "qpdf-debugsource-11.1.0-4.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-devel-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "qpdf-devel-11.1.0-4.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-8.4.2-6",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "qpdf-8.4.2-6.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debuginfo-8.4.2-6",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "qpdf-debuginfo-8.4.2-6.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debugsource-8.4.2-6",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "qpdf-debugsource-8.4.2-6.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-devel-8.4.2-6",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "qpdf-devel-8.4.2-6.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "qpdf-11.1.0-4.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debuginfo-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "qpdf-debuginfo-11.1.0-4.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debugsource-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "qpdf-debugsource-11.1.0-4.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-devel-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "qpdf-devel-11.1.0-4.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "qpdf-11.1.0-4.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debuginfo-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "qpdf-debuginfo-11.1.0-4.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debugsource-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "qpdf-debugsource-11.1.0-4.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "qpdf-devel-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "qpdf-devel-11.1.0-4.oe2403sp3.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "qpdf-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "qpdf-11.1.0-4.oe2403sp4.src.rpm"
+          },
+          {
+            "ProductID": "qpdf-8.4.2-6",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "qpdf-8.4.2-6.oe2203sp4.src.rpm"
+          },
+          {
+            "ProductID": "qpdf-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "qpdf-11.1.0-4.oe2403sp1.src.rpm"
+          },
+          {
+            "ProductID": "qpdf-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "qpdf-11.1.0-4.oe2403sp3.src.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "qpdf-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "qpdf-11.1.0-4.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debuginfo-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "qpdf-debuginfo-11.1.0-4.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debugsource-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "qpdf-debugsource-11.1.0-4.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-devel-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "qpdf-devel-11.1.0-4.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-8.4.2-6",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "qpdf-8.4.2-6.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debuginfo-8.4.2-6",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "qpdf-debuginfo-8.4.2-6.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debugsource-8.4.2-6",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "qpdf-debugsource-8.4.2-6.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-devel-8.4.2-6",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "qpdf-devel-8.4.2-6.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "qpdf-11.1.0-4.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debuginfo-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "qpdf-debuginfo-11.1.0-4.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debugsource-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "qpdf-debugsource-11.1.0-4.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-devel-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "qpdf-devel-11.1.0-4.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "qpdf-11.1.0-4.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debuginfo-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "qpdf-debuginfo-11.1.0-4.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-debugsource-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "qpdf-debugsource-11.1.0-4.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "qpdf-devel-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "qpdf-devel-11.1.0-4.oe2403sp3.x86_64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "noarch",
+        "Productions": [
+          {
+            "ProductID": "qpdf-help-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "qpdf-help-11.1.0-4.oe2403sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "qpdf-help-8.4.2-6",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "qpdf-help-8.4.2-6.oe2203sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "qpdf-help-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "qpdf-help-11.1.0-4.oe2403sp1.noarch.rpm"
+          },
+          {
+            "ProductID": "qpdf-help-11.1.0-4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "qpdf-help-11.1.0-4.oe2403sp3.noarch.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5971"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-147285"
+    },
+    {
+      "URL": "https://github.com/qpdf/qpdf/security/advisories/GHSA-248r-xqc3-9538"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-147285",
+      "Note": "qpdf before 12.4.3 contains a denial of service vulnerability in QPDF_linearization.cc that allows attackers to trigger huge memory allocations via unbounded shared object counts in hint tables. Attackers can supply a small crafted linearized PDF with large nshared_total or nshared_objects values and zero bit widths, causing multi-GiB allocations that crash qpdf --check or checkLinearization().",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "6.5",
+        "Vector": "AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "qpdf security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5971"
+      }
+    }
+  ]
+}

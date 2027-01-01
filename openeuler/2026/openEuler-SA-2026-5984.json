@@ -1,0 +1,184 @@
+{
+  "Title": "An update for python-celery is now available for openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-24.03-LTS-SP1",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5984",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "python-celery security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for python-celery is now available for openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-24.03-LTS-SP1",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "Distributed Task Queue.\n\nSecurity Fix(es):\n\nCelery through 5.7.0 contains a cleartext transmission vulnerability in CouchBackend.__init__() in celery/backends/couchdb.py that discards the configured https scheme and defaults to http. Network attackers positioned between Celery workers or clients and CouchDB can capture basic authentication credentials and task results sent without TLS.(CVE-2026-151068)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for python-celery is now available for master/openEuler-20.03-LTS-SP4/openEuler-22.03-LTS-SP4/openEuler-24.03-LTS-Next/openEuler-24.03-LTS-SP1/openEuler-24.03-LTS-SP3/openEuler-24.03-LTS-SP4.\n\nopenEuler Security has rated this update as having a security impact of high. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "High",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "python-celery",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "python-celery-5.3.4-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "python-celery-5.3.4-2.oe2403sp3.src.rpm"
+          },
+          {
+            "ProductID": "python-celery-5.3.4-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "python-celery-5.3.4-2.oe2403sp4.src.rpm"
+          },
+          {
+            "ProductID": "python-celery-5.3.4-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "python-celery-5.3.4-2.oe2403sp1.src.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "noarch",
+        "Productions": [
+          {
+            "ProductID": "python-celery-help-5.3.4-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "python-celery-help-5.3.4-2.oe2403sp3.noarch.rpm"
+          },
+          {
+            "ProductID": "python3-celery-5.3.4-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "python3-celery-5.3.4-2.oe2403sp3.noarch.rpm"
+          },
+          {
+            "ProductID": "python-celery-help-5.3.4-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "python-celery-help-5.3.4-2.oe2403sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "python3-celery-5.3.4-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "python3-celery-5.3.4-2.oe2403sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "python-celery-help-5.3.4-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "python-celery-help-5.3.4-2.oe2403sp1.noarch.rpm"
+          },
+          {
+            "ProductID": "python3-celery-5.3.4-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "python3-celery-5.3.4-2.oe2403sp1.noarch.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5984"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-151068"
+    },
+    {
+      "URL": "https://vuldb.com/vuln/457235"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-151068",
+      "Note": "Celery through 5.7.0 contains a cleartext transmission vulnerability in CouchBackend.__init__() in celery/backends/couchdb.py that discards the configured https scheme and defaults to http. Network attackers positioned between Celery workers or clients and CouchDB can capture basic authentication credentials and task results sent without TLS.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "8.2",
+        "Vector": "AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "python-celery security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5984"
+      }
+    }
+  ]
+}

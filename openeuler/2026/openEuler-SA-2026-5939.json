@@ -1,0 +1,286 @@
+{
+  "Title": "An update for curl is now available for openEuler-24.03-LTS-SP3",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5939",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "curl security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for curl is now available for openEuler-24.03-LTS-SP3",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "cURL is a computer software project providing a library (libcurl) and command-line tool (curl) for transferring data using various protocols.\n\nSecurity Fix(es):\n\nWhen writing a long cookie name and value to a Netscape cookie jar, when\naccessing a long request path, a remote HTTP server can make `curl` write a\nrecord that exceeds its line-length parsing limit. Consequently, any\nsubsequent `curl` invocation reading from that same cookie jar using\n`--cookie` silently aborts parsing prematurely upon encountering the too long\nline, ignoring all subsequent valid cookies in the file.(CVE-2026-111481)\n\nWhen `curl -O -J` encounters a `Content-Disposition:` header lacking a usable\n`filename=`, it can prematurely open and truncate an existing file whose name\nmatches the URL-derived output filename. If a later `Content-Disposition:`\nheader specifies that same filename, curl terminates with return code 23,\nbut the file has already been truncated, violating its documented no-overwrite\nbehavior.(CVE-2026-111951)\n\nWith the libssh2 backend, an on-path attacker who holds no keys can cut the\nend off an SCP upload while curl `-T` still exits 0 and `curl_easy_perform()`\nreturns CURLE_OK, even with host key verification on.(CVE-2026-124334)\n\nA flaw in libcurl makes use an already freed list of headers when the transfer\nfirst sent an email over SMTP or IMAP, the header list is cleared and then the\ncurl handle is duplicated.(CVE-2026-125700)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for curl is now available for openEuler-24.03-LTS-SP3.\n\nopenEuler Security has rated this update as having a security impact of medium. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "Medium",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "curl",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "curl-8.4.0-44",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "curl-8.4.0-44.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "curl-debuginfo-8.4.0-44",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "curl-debuginfo-8.4.0-44.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "curl-debugsource-8.4.0-44",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "curl-debugsource-8.4.0-44.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "libcurl-8.4.0-44",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "libcurl-8.4.0-44.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "libcurl-devel-8.4.0-44",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "libcurl-devel-8.4.0-44.oe2403sp3.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "curl-8.4.0-44",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "curl-8.4.0-44.oe2403sp3.src.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "curl-8.4.0-44",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "curl-8.4.0-44.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "curl-debuginfo-8.4.0-44",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "curl-debuginfo-8.4.0-44.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "curl-debugsource-8.4.0-44",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "curl-debugsource-8.4.0-44.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "libcurl-8.4.0-44",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "libcurl-8.4.0-44.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "libcurl-devel-8.4.0-44",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "libcurl-devel-8.4.0-44.oe2403sp3.x86_64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "noarch",
+        "Productions": [
+          {
+            "ProductID": "curl-help-8.4.0-44",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "curl-help-8.4.0-44.oe2403sp3.noarch.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5939"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-125700"
+    },
+    {
+      "URL": "https://security.snyk.io/vuln/SNYK-DEBIAN13-CURL-24179593"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-111481",
+      "Note": "When writing a long cookie name and value to a Netscape cookie jar, when\naccessing a long request path, a remote HTTP server can make `curl` write a\nrecord that exceeds its line-length parsing limit. Consequently, any\nsubsequent `curl` invocation reading from that same cookie jar using\n`--cookie` silently aborts parsing prematurely upon encountering the too long\nline, ignoring all subsequent valid cookies in the file.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP3"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.9",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "curl security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5939"
+      }
+    },
+    {
+      "CVE": "CVE-2026-111951",
+      "Note": "When `curl -O -J` encounters a `Content-Disposition:` header lacking a usable\n`filename=`, it can prematurely open and truncate an existing file whose name\nmatches the URL-derived output filename. If a later `Content-Disposition:`\nheader specifies that same filename, curl terminates with return code 23,\nbut the file has already been truncated, violating its documented no-overwrite\nbehavior.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP3"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.9",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "curl security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5939"
+      }
+    },
+    {
+      "CVE": "CVE-2026-124334",
+      "Note": "With the libssh2 backend, an on-path attacker who holds no keys can cut the\nend off an SCP upload while curl `-T` still exits 0 and `curl_easy_perform()`\nreturns CURLE_OK, even with host key verification on.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Low"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP3"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "3.7",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "curl security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5939"
+      }
+    },
+    {
+      "CVE": "CVE-2026-125700",
+      "Note": "A flaw in libcurl makes use an already freed list of headers when the transfer\nfirst sent an email over SMTP or IMAP, the header list is cleared and then the\ncurl handle is duplicated.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP3"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "6.5",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "curl security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5939"
+      }
+    }
+  ]
+}

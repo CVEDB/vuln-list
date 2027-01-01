@@ -1,0 +1,731 @@
+{
+  "Title": "An update for proftpd is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5931",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "proftpd security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for proftpd is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "ProFTPD is an enhanced FTP server with a focus toward simplicity, security, and ease of configuration. It features a very Apache-like configuration syntax, and a highly customizable server infrastructure, including support for multiple \u0026apos;virtual\u0026apos; FTP servers, anonymous FTP, and permission-based directory visibility. %if 1 This package defaults to the standalone behavior of ProFTPD, but all the needed scripts to have it run by systemd instead are included. %else This package defaults to the standalone behavior of ProFTPD, but all the needed scripts to have it run by xinetd instead are included. %endif\n\nSecurity Fix(es):\n\nProFTPD before 1.3.9g and 1.3.10rc1 before 1.3.10rc7 contains a NULL pointer dereference in mod_sftp publickey authentication that allows unauthenticated remote attackers to crash the SFTP session process. Attackers can send an SSH_MSG_USERAUTH_REQUEST stating an RSA, DSA or ECDSA algorithm with an ssh-ed25519 key blob, causing sftp_keys_verify_pubkey_type() to dereference a NULL key and segfault.(CVE-2026-156312)\n\nProFTPD before 1.3.9g and 1.3.10rc1 before 1.3.10rc7 contains a NULL pointer dereference vulnerability in mod_sftp key exchange that allows unauthenticated remote attackers to crash the SFTP session process. Attackers can negotiate curve25519-sha256 via KEXINIT then send an unexpected KEX_DH_GEX_REQUEST, causing sftp_kex_handle() to pass a NULL DH object to DH_set0_pqg() and segfault.(CVE-2026-156314)\n\nIn ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, mod_sftp's SCP download (send_data() in contrib/mod_sftp/scp.c) loops forever when the file being sent is truncated during the transfer: the read returns 0 at the new end of the file, the sent length never reaches the size taken when the transfer started, and each iteration resets the NoTransfer and Stalled timers. An authenticated SCP user who downloads a file that they (or another process) truncate during the transfer makes the session process spin without handling client packets until TimeoutIdle or TimeoutSession ends it (denial of service).(CVE-2026-159549)\n\nIn ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unbounded recursion occurs: a recursive directory listing (LIST -R or STAT -R) in mod_ls (modules/mod_ls.c, listdir()) that follows symlinks (with the -L option, or with ShowSymlinks off) recurses without bound into a symlink to one of the directory's own parents given by absolute path; is_safe_symlink() only rejects relative targets such as . or .., and the ListOptions maxdepth, maxdirs, and maxfiles limits are unlimited by default. A logged-in FTP user with such a symlink in a directory they can list (for example, one they created through SFTP or a shell) makes their session process overflow its stack or exhaust its memory (denial of service).(CVE-2026-159550)\n\nIn ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, pr_netio_write() (src/netio.c) loops without progress when it writes to a data stream after the transfer has been aborted: pr_netio_poll() reports the abort only once, the data stream case then skips the write because of XFER_ABORTED, and the remaining length never decreases. A logged-in FTP user (including an anonymous user, if anonymous logins are allowed) who sends ABOR during a NLST or LIST of a large directory makes their session process spin until TimeoutStalled (default 3600 seconds, never if 0) ends it; repeated sessions consume the server's CPU (denial of service).(CVE-2026-159551)\n\nIn ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unauthenticated clients can cause a service outage related to a loop. mod_ban (contrib/mod_ban.c) does not detect that its ban list or ban event list (512 entries each) is full: ban_list_add() and ban_event_list_add() compare the scanned slot index with a starting index read before wrapping, which the wrapped index never takes again, so adding an entry to a full list loops until a session timer ends the session. ban_event_list_add() spins while holding the shared-memory write lock of the ban table, which blocks other sessions. With BanOnEvent rules such as MaxLoginAttemptsFromUser configured, an unauthenticated remote client can fill the event list (e.g. 512 failed logins as different users) and trigger the loop repeatedly (denial of service).(CVE-2026-159552)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for proftpd is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4.\n\nopenEuler Security has rated this update as having a security impact of high. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "High",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "proftpd",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-22.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "openEuler-22.03-LTS-SP4"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "proftpd-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-1.3.9a-8.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debuginfo-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-debuginfo-1.3.9a-8.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debugsource-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-debugsource-1.3.9a-8.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-devel-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-devel-1.3.9a-8.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-ldap-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-ldap-1.3.9a-8.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-mysql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-mysql-1.3.9a-8.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-postgresql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-postgresql-1.3.9a-8.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-proxy-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-proxy-1.3.9a-8.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-sqlite-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-sqlite-1.3.9a-8.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-utils-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-utils-1.3.9a-8.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-1.3.9a-8.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debuginfo-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-debuginfo-1.3.9a-8.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debugsource-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-debugsource-1.3.9a-8.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-devel-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-devel-1.3.9a-8.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-ldap-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-ldap-1.3.9a-8.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-mysql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-mysql-1.3.9a-8.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-postgresql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-postgresql-1.3.9a-8.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-proxy-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-proxy-1.3.9a-8.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-sqlite-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-sqlite-1.3.9a-8.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-utils-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-utils-1.3.9a-8.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-1.3.9a-8.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debuginfo-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-debuginfo-1.3.9a-8.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debugsource-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-debugsource-1.3.9a-8.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-devel-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-devel-1.3.9a-8.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-ldap-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-ldap-1.3.9a-8.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-mysql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-mysql-1.3.9a-8.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-postgresql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-postgresql-1.3.9a-8.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-proxy-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-proxy-1.3.9a-8.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-sqlite-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-sqlite-1.3.9a-8.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-utils-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-utils-1.3.9a-8.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-1.3.9a-8.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debuginfo-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-debuginfo-1.3.9a-8.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debugsource-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-debugsource-1.3.9a-8.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-devel-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-devel-1.3.9a-8.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-ldap-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-ldap-1.3.9a-8.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-mysql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-mysql-1.3.9a-8.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-postgresql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-postgresql-1.3.9a-8.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-proxy-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-proxy-1.3.9a-8.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-sqlite-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-sqlite-1.3.9a-8.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "proftpd-utils-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-utils-1.3.9a-8.oe2203sp4.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "proftpd-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-1.3.9a-8.oe2403sp1.src.rpm"
+          },
+          {
+            "ProductID": "proftpd-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-1.3.9a-8.oe2403sp3.src.rpm"
+          },
+          {
+            "ProductID": "proftpd-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-1.3.9a-8.oe2403sp4.src.rpm"
+          },
+          {
+            "ProductID": "proftpd-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-1.3.9a-8.oe2203sp4.src.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "proftpd-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-1.3.9a-8.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debuginfo-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-debuginfo-1.3.9a-8.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debugsource-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-debugsource-1.3.9a-8.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-devel-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-devel-1.3.9a-8.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-ldap-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-ldap-1.3.9a-8.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-mysql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-mysql-1.3.9a-8.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-postgresql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-postgresql-1.3.9a-8.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-proxy-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-proxy-1.3.9a-8.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-sqlite-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-sqlite-1.3.9a-8.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-utils-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "proftpd-utils-1.3.9a-8.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-1.3.9a-8.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debuginfo-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-debuginfo-1.3.9a-8.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debugsource-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-debugsource-1.3.9a-8.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-devel-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-devel-1.3.9a-8.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-ldap-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-ldap-1.3.9a-8.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-mysql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-mysql-1.3.9a-8.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-postgresql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-postgresql-1.3.9a-8.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-proxy-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-proxy-1.3.9a-8.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-sqlite-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-sqlite-1.3.9a-8.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-utils-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "proftpd-utils-1.3.9a-8.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-1.3.9a-8.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debuginfo-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-debuginfo-1.3.9a-8.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debugsource-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-debugsource-1.3.9a-8.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-devel-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-devel-1.3.9a-8.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-ldap-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-ldap-1.3.9a-8.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-mysql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-mysql-1.3.9a-8.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-postgresql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-postgresql-1.3.9a-8.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-proxy-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-proxy-1.3.9a-8.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-sqlite-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-sqlite-1.3.9a-8.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-utils-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "proftpd-utils-1.3.9a-8.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-1.3.9a-8.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debuginfo-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-debuginfo-1.3.9a-8.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-debugsource-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-debugsource-1.3.9a-8.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-devel-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-devel-1.3.9a-8.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-ldap-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-ldap-1.3.9a-8.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-mysql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-mysql-1.3.9a-8.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-postgresql-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-postgresql-1.3.9a-8.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-proxy-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-proxy-1.3.9a-8.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-sqlite-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-sqlite-1.3.9a-8.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "proftpd-utils-1.3.9a-8",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "proftpd-utils-1.3.9a-8.oe2203sp4.x86_64.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5931"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-159552"
+    },
+    {
+      "URL": "https://github.com/proftpd/proftpd/pull/2599"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-156312",
+      "Note": "ProFTPD before 1.3.9g and 1.3.10rc1 before 1.3.10rc7 contains a NULL pointer dereference in mod_sftp publickey authentication that allows unauthenticated remote attackers to crash the SFTP session process. Attackers can send an SSH_MSG_USERAUTH_REQUEST stating an RSA, DSA or ECDSA algorithm with an ssh-ed25519 key blob, causing sftp_keys_verify_pubkey_type() to dereference a NULL key and segfault.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "6.9",
+        "Vector": "AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "proftpd security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5931"
+      }
+    },
+    {
+      "CVE": "CVE-2026-156314",
+      "Note": "ProFTPD before 1.3.9g and 1.3.10rc1 before 1.3.10rc7 contains a NULL pointer dereference vulnerability in mod_sftp key exchange that allows unauthenticated remote attackers to crash the SFTP session process. Attackers can negotiate curve25519-sha256 via KEXINIT then send an unexpected KEX_DH_GEX_REQUEST, causing sftp_kex_handle() to pass a NULL DH object to DH_set0_pqg() and segfault.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "6.9",
+        "Vector": "AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "proftpd security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5931"
+      }
+    },
+    {
+      "CVE": "CVE-2026-159549",
+      "Note": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, mod_sftp's SCP download (send_data() in contrib/mod_sftp/scp.c) loops forever when the file being sent is truncated during the transfer: the read returns 0 at the new end of the file, the sent length never reaches the size taken when the transfer started, and each iteration resets the NoTransfer and Stalled timers. An authenticated SCP user who downloads a file that they (or another process) truncate during the transfer makes the session process spin without handling client packets until TimeoutIdle or TimeoutSession ends it (denial of service).",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Low"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "3.1",
+        "Vector": "AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "proftpd security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5931"
+      }
+    },
+    {
+      "CVE": "CVE-2026-159550",
+      "Note": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unbounded recursion occurs: a recursive directory listing (LIST -R or STAT -R) in mod_ls (modules/mod_ls.c, listdir()) that follows symlinks (with the -L option, or with ShowSymlinks off) recurses without bound into a symlink to one of the directory's own parents given by absolute path; is_safe_symlink() only rejects relative targets such as . or .., and the ListOptions maxdepth, maxdirs, and maxfiles limits are unlimited by default. A logged-in FTP user with such a symlink in a directory they can list (for example, one they created through SFTP or a shell) makes their session process overflow its stack or exhaust its memory (denial of service).",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "4.3",
+        "Vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "proftpd security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5931"
+      }
+    },
+    {
+      "CVE": "CVE-2026-159551",
+      "Note": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, pr_netio_write() (src/netio.c) loops without progress when it writes to a data stream after the transfer has been aborted: pr_netio_poll() reports the abort only once, the data stream case then skips the write because of XFER_ABORTED, and the remaining length never decreases. A logged-in FTP user (including an anonymous user, if anonymous logins are allowed) who sends ABOR during a NLST or LIST of a large directory makes their session process spin until TimeoutStalled (default 3600 seconds, never if 0) ends it; repeated sessions consume the server's CPU (denial of service).",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "4.3",
+        "Vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "proftpd security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5931"
+      }
+    },
+    {
+      "CVE": "CVE-2026-159552",
+      "Note": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unauthenticated clients can cause a service outage related to a loop. mod_ban (contrib/mod_ban.c) does not detect that its ban list or ban event list (512 entries each) is full: ban_list_add() and ban_event_list_add() compare the scanned slot index with a starting index read before wrapping, which the wrapped index never takes again, so adding an entry to a full list loops until a session timer ends the session. ban_event_list_add() spins while holding the shared-memory write lock of the ban table, which blocks other sessions. With BanOnEvent rules such as MaxLoginAttemptsFromUser configured, an unauthenticated remote client can fill the event list (e.g. 512 failed logins as different users) and trigger the loop repeatedly (denial of service).",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "7.5",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "proftpd security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5931"
+      }
+    }
+  ]
+}

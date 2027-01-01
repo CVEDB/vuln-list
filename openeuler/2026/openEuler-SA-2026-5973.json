@@ -1,0 +1,361 @@
+{
+  "Title": "An update for cryptsetup is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5973",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "cryptsetup security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for cryptsetup is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "cryptsetup is a utility used to conveniently set up disk encryption based on the DMCrypt kernel module.\n\nSecurity Fix(es):\n\nA flaw was found in cryptsetup. An attacker with write access to the raw Linux Unified Key Setup (LUKS2) header of a closed storage device can supply a malformed header digest that improperly bypasses verification checks. When an authorized user subsequently unlocks the volume using a valid passphrase, cryptsetup may execute unintended in-place data decryption and store subsequent data writes in plaintext. This results in information disclosure and compromised data integrity on encrypted volumes.(CVE-2026-154191)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for cryptsetup is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4.\n\nopenEuler Security has rated this update as having a security impact of medium. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "Medium",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "cryptsetup",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "cryptsetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "cryptsetup-2.6.1-7.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-debuginfo-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "cryptsetup-debuginfo-2.6.1-7.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-debugsource-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "cryptsetup-debugsource-2.6.1-7.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-devel-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "cryptsetup-devel-2.6.1-7.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "integritysetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "integritysetup-2.6.1-7.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "veritysetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "veritysetup-2.6.1-7.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "cryptsetup-2.6.1-7.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-debuginfo-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "cryptsetup-debuginfo-2.6.1-7.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-debugsource-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "cryptsetup-debugsource-2.6.1-7.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-devel-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "cryptsetup-devel-2.6.1-7.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "integritysetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "integritysetup-2.6.1-7.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "veritysetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "veritysetup-2.6.1-7.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "cryptsetup-2.6.1-7.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-debuginfo-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "cryptsetup-debuginfo-2.6.1-7.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-debugsource-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "cryptsetup-debugsource-2.6.1-7.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-devel-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "cryptsetup-devel-2.6.1-7.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "integritysetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "integritysetup-2.6.1-7.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "veritysetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "veritysetup-2.6.1-7.oe2403sp4.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "cryptsetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "cryptsetup-2.6.1-7.oe2403sp1.src.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "cryptsetup-2.6.1-7.oe2403sp3.src.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "cryptsetup-2.6.1-7.oe2403sp4.src.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "cryptsetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "cryptsetup-2.6.1-7.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-debuginfo-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "cryptsetup-debuginfo-2.6.1-7.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-debugsource-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "cryptsetup-debugsource-2.6.1-7.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-devel-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "cryptsetup-devel-2.6.1-7.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "integritysetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "integritysetup-2.6.1-7.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "veritysetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "veritysetup-2.6.1-7.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "cryptsetup-2.6.1-7.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-debuginfo-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "cryptsetup-debuginfo-2.6.1-7.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-debugsource-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "cryptsetup-debugsource-2.6.1-7.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-devel-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "cryptsetup-devel-2.6.1-7.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "integritysetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "integritysetup-2.6.1-7.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "veritysetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "veritysetup-2.6.1-7.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "cryptsetup-2.6.1-7.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-debuginfo-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "cryptsetup-debuginfo-2.6.1-7.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-debugsource-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "cryptsetup-debugsource-2.6.1-7.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-devel-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "cryptsetup-devel-2.6.1-7.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "integritysetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "integritysetup-2.6.1-7.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "veritysetup-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "veritysetup-2.6.1-7.oe2403sp4.x86_64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "noarch",
+        "Productions": [
+          {
+            "ProductID": "cryptsetup-help-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "cryptsetup-help-2.6.1-7.oe2403sp1.noarch.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-help-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "cryptsetup-help-2.6.1-7.oe2403sp3.noarch.rpm"
+          },
+          {
+            "ProductID": "cryptsetup-help-2.6.1-7",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "cryptsetup-help-2.6.1-7.oe2403sp4.noarch.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5973"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-154191"
+    },
+    {
+      "URL": "https://nvd.nist.gov/vuln/detail/CVE-2026-154191"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-154191",
+      "Note": "A flaw was found in cryptsetup. An attacker with write access to the raw Linux Unified Key Setup (LUKS2) header of a closed storage device can supply a malformed header digest that improperly bypasses verification checks. When an authorized user subsequently unlocks the volume using a valid passphrase, cryptsetup may execute unintended in-place data decryption and store subsequent data writes in plaintext. This results in information disclosure and compromised data integrity on encrypted volumes.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.9",
+        "Vector": "AV:P/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "cryptsetup security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5973"
+      }
+    }
+  ]
+}

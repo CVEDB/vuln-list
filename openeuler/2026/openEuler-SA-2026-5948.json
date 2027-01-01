@@ -1,0 +1,301 @@
+{
+  "Title": "An update for nautilus is now available for openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-24.03-LTS-SP1",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5948",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "nautilus security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for nautilus is now available for openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-24.03-LTS-SP1",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "It\u0026apos;s easier to manage your files for the GNOME desktop. Ability to browse directories on local and remote systems. preview folders and launch related programs. It is also handle icons on the GNOME desktop.\n\nSecurity Fix(es):\n\nA flaw was found in Nautilus. When a removable drive or disk image is unmounted or ejected, Nautilus prompts the user to empty the trash without verifying whether the trash directory paths are symbolic links. An attacker can exploit this flaw by tricking a user into mounting a crafted storage volume and confirming the prompt to empty the trash, leading to the arbitrary deletion of files accessible to that user.(CVE-2026-111802)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for nautilus is now available for openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-24.03-LTS-SP1.\n\nopenEuler Security has rated this update as having a security impact of medium. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "Medium",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "nautilus",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "nautilus-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "nautilus-44.2.1-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "nautilus-debuginfo-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "nautilus-debuginfo-44.2.1-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "nautilus-debugsource-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "nautilus-debugsource-44.2.1-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "nautilus-devel-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "nautilus-devel-44.2.1-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "nautilus-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "nautilus-44.2.1-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "nautilus-debuginfo-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "nautilus-debuginfo-44.2.1-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "nautilus-debugsource-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "nautilus-debugsource-44.2.1-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "nautilus-devel-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "nautilus-devel-44.2.1-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "nautilus-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "nautilus-44.2.1-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "nautilus-debuginfo-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "nautilus-debuginfo-44.2.1-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "nautilus-debugsource-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "nautilus-debugsource-44.2.1-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "nautilus-devel-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "nautilus-devel-44.2.1-2.oe2403sp1.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "nautilus-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "nautilus-44.2.1-2.oe2403sp3.src.rpm"
+          },
+          {
+            "ProductID": "nautilus-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "nautilus-44.2.1-2.oe2403sp4.src.rpm"
+          },
+          {
+            "ProductID": "nautilus-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "nautilus-44.2.1-2.oe2403sp1.src.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "nautilus-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "nautilus-44.2.1-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "nautilus-debuginfo-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "nautilus-debuginfo-44.2.1-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "nautilus-debugsource-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "nautilus-debugsource-44.2.1-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "nautilus-devel-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "nautilus-devel-44.2.1-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "nautilus-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "nautilus-44.2.1-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "nautilus-debuginfo-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "nautilus-debuginfo-44.2.1-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "nautilus-debugsource-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "nautilus-debugsource-44.2.1-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "nautilus-devel-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "nautilus-devel-44.2.1-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "nautilus-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "nautilus-44.2.1-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "nautilus-debuginfo-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "nautilus-debuginfo-44.2.1-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "nautilus-debugsource-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "nautilus-debugsource-44.2.1-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "nautilus-devel-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "nautilus-devel-44.2.1-2.oe2403sp1.x86_64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "noarch",
+        "Productions": [
+          {
+            "ProductID": "nautilus-help-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "nautilus-help-44.2.1-2.oe2403sp3.noarch.rpm"
+          },
+          {
+            "ProductID": "nautilus-help-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "nautilus-help-44.2.1-2.oe2403sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "nautilus-help-44.2.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "nautilus-help-44.2.1-2.oe2403sp1.noarch.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5948"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-111802"
+    },
+    {
+      "URL": "https://nvd.nist.gov/vuln/detail/CVE-2026-111802"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-111802",
+      "Note": "A flaw was found in Nautilus. When a removable drive or disk image is unmounted or ejected, Nautilus prompts the user to empty the trash without verifying whether the trash directory paths are symbolic links. An attacker can exploit this flaw by tricking a user into mounting a crafted storage volume and confirming the prompt to empty the trash, leading to the arbitrary deletion of files accessible to that user.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "6.6",
+        "Vector": "AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:H/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "nautilus security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5948"
+      }
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "Title": "An update for rubygem-websocket-driver is now available for openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5993",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "rubygem-websocket-driver security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for rubygem-websocket-driver is now available for openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "This module provides a complete implementation of the WebSocket protocols that can be hooked up to any TCP library. It aims to simplify things by decoupling the protocol details from the I/O layer, such that users only need to implement code to stream data in and out of it without needing to know anything about how the protocol actually works. Think of it as a complete WebSocket system with pluggable I/O.\n\nSecurity Fix(es):\n\nwebsocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.9.2, after a server calls close(), the closing parser state can continue accepting message data from a client that ignores the Close frame without enforcing max_length. A client can exploit a half-open TCP connection to send an oversized message while the server waits for the peer's Close response, causing unbounded buffering and an unauthenticated remote server crash. This issue is fixed in version 0.9.2.(CVE-2026-144294)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for rubygem-websocket-driver is now available for master/openEuler-20.03-LTS-SP4/openEuler-22.03-LTS-SP4/openEuler-24.03-LTS-Next/openEuler-24.03-LTS-SP1/openEuler-24.03-LTS-SP3/openEuler-24.03-LTS-SP4.\n\nopenEuler Security has rated this update as having a security impact of high. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "High",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "rubygem-websocket-driver",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-22.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "openEuler-22.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "rubygem-websocket-driver-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "rubygem-websocket-driver-0.7.6-3.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debuginfo-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "rubygem-websocket-driver-debuginfo-0.7.6-3.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debugsource-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "rubygem-websocket-driver-debugsource-0.7.6-3.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-0.7.6-3.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debuginfo-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-debuginfo-0.7.6-3.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debugsource-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-debugsource-0.7.6-3.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-0.6.5-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-0.6.5-3.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debuginfo-0.6.5-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-debuginfo-0.6.5-3.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debugsource-0.6.5-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-debugsource-0.6.5-3.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "rubygem-websocket-driver-0.7.6-3.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debuginfo-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "rubygem-websocket-driver-debuginfo-0.7.6-3.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debugsource-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "rubygem-websocket-driver-debugsource-0.7.6-3.oe2403sp1.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "rubygem-websocket-driver-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "rubygem-websocket-driver-0.7.6-3.oe2403sp3.src.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-0.7.6-3.oe2403sp4.src.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-0.6.5-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-0.6.5-3.oe2203sp4.src.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "rubygem-websocket-driver-0.7.6-3.oe2403sp1.src.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "rubygem-websocket-driver-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "rubygem-websocket-driver-0.7.6-3.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debuginfo-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "rubygem-websocket-driver-debuginfo-0.7.6-3.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debugsource-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "rubygem-websocket-driver-debugsource-0.7.6-3.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-0.7.6-3.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debuginfo-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-debuginfo-0.7.6-3.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debugsource-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-debugsource-0.7.6-3.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-0.6.5-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-0.6.5-3.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debuginfo-0.6.5-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-debuginfo-0.6.5-3.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debugsource-0.6.5-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-debugsource-0.6.5-3.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "rubygem-websocket-driver-0.7.6-3.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debuginfo-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "rubygem-websocket-driver-debuginfo-0.7.6-3.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-debugsource-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "rubygem-websocket-driver-debugsource-0.7.6-3.oe2403sp1.x86_64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "noarch",
+        "Productions": [
+          {
+            "ProductID": "rubygem-websocket-driver-doc-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "rubygem-websocket-driver-doc-0.7.6-3.oe2403sp3.noarch.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-doc-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-doc-0.7.6-3.oe2403sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-doc-0.6.5-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "rubygem-websocket-driver-doc-0.6.5-3.oe2203sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "rubygem-websocket-driver-doc-0.7.6-3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "rubygem-websocket-driver-doc-0.7.6-3.oe2403sp1.noarch.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5993"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-144294"
+    },
+    {
+      "URL": "https://security.snyk.io/vuln/SNYK-DEBIAN14-NODEWEBSOCKETDRIVER-23732644"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-144294",
+      "Note": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.9.2, after a server calls close(), the closing parser state can continue accepting message data from a client that ignores the Close frame without enforcing max_length. A client can exploit a half-open TCP connection to send an oversized message while the server waits for the peer's Close response, causing unbounded buffering and an unauthenticated remote server crash. This issue is fixed in version 0.9.2.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "7.5",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "rubygem-websocket-driver security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5993"
+      }
+    }
+  ]
+}

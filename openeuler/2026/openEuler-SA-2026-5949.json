@@ -1,0 +1,371 @@
+{
+  "Title": "An update for lwip is now available for openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5949",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "lwip security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for lwip is now available for openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "lwip is a small independent implementation of the TCP/IP protocol suite.\n\nSecurity Fix(es):\n\nlwIP 2.2.0 through 2.2.1, fixed in commit ab2f69c, contains a stack out-of-bounds write vulnerability in mdns_handle_response that allows adjacent attackers to corrupt stack memory by sending mDNS responses with invalid domain names. Attackers on the local link can send multicast PTR answers with oversized RDLENGTH or SRV answers with RDLENGTH below 6 during a service search, overflowing a 256-byte stack buffer and crashing the device.(CVE-2026-112062)\n\nlwIP 2.0.0 through 2.2.1 built with the SNMP agent contains an out-of-bounds read vulnerability in snmp_pbuf_stream_writeto() that bounds copies by pbuf-\u003elen instead of remaining bytes. Remote unauthenticated attackers knowing the read community can send fragmented SNMP requests to receive adjacent receive-buffer or pool memory echoed in responses.(CVE-2026-119053)\n\nIn lwIP, dhcp_recv() (src/core/ipv4/dhcp.c) binds a RENEWING or REBINDING DHCP ACK without restarting Address Conflict Detection (ACD). If the ACK carries a different yiaddr, the lease moves to the new address but ACD keeps defending the old one. An attacker on the same link who answers the renew with a new address (rogue DHCP server) and then sends two forged ARP replies for the old address within DEFEND_INTERVAL (10 s) makes ACD report a conflict for an address the device no longer uses. The device declines and drops its valid lease (address 0.0.0.0). This can be repeated on every lease, giving an adjacent-network denial of service. It is a logic bug with no memory corruption. ACD is enabled by default with DHCP (LWIP_DHCP_DOES_ACD_CHECK defaults to LWIP_DHCP).(CVE-2026-147165)\n\nIn lwIP, tcp_receive() (src/core/tcp_in.c) queues an out-of-order TCP segment on the ooseq queue without trimming it to the right edge of the receive window when TCP_QUEUE_OOSEQ is enabled (the default). A remote, unauthenticated attacker on an established connection can send one out-of-order segment whose payload ends one byte past the window edge, followed by in-order data. When the queued segment is merged, the code subtracts more than the remaining rcv_wnd. Builds with asserts abort ('tcp_receive: ooseq tcplen \u003e rcv_wnd'); release builds wrap rcv_wnd to about 65535 and advertise that window, so the attacker can push data past the real receive window and exhaust packet buffers. On a Raspberry Pi Pico 2 W running stock MicroPython 1.29 (lwIP 2.2.1, default TCP settings) with a listening socket that reads slowly or does not read, this took the whole network stack down until a hardware reset: no ICMP replies and no SYN-ACK to new connections.(CVE-2026-147166)\n\nIn the lwIP MQTT client (src/apps/mqtt/mqtt.c), two places call an application request callback and then keep using the client object: mqtt_tcp_sent_cb() and mqtt_request_time_elapsed() (called from mqtt_cyclic_timer()). If the callback frees the client, a pattern the earlier fix for bug #68893 (commit f6137fbc) made supported, lwIP then reads and writes freed memory. That earlier fix guarded only the receive path. A malicious or compromised MQTT broker triggers the first site by TCP-acknowledging a QoS 0 PUBLISH and the second by withholding a SUBACK or PUBACK for MQTT_REQ_TIMEOUT (30 s). ASAN reports a heap-use-after-free write; release builds corrupt the heap silently. Requires an application that compiles in the optional MQTT client (src/apps/mqtt/mqtt.c, requiring LWIP_TCP and LWIP_CALLBACK_API) and frees the client inside a request callback. Code execution is not claimed.(CVE-2026-148995)\n\nlwIP TCP/IP Stack MQTT is vulnerable to an out-of-bounds write, which may allow an attacker to gain full code execution on the device.(CVE-2026-87121)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for lwip is now available for openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4.\n\nopenEuler Security has rated this update as having a security impact of critical. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "Critical",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "lwip",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-22.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "openEuler-22.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "lwip-2.2.0-77",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "lwip-2.2.0-77.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "lwip-2.2.0-77",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "lwip-2.2.0-77.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "lwip-2.2.0-77",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "lwip-2.2.0-77.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "lwip-2.2.0-77",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "lwip-2.2.0-77.oe2403sp4.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "lwip-2.2.0-77",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "lwip-2.2.0-77.oe2203sp4.src.rpm"
+          },
+          {
+            "ProductID": "lwip-2.2.0-77",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "lwip-2.2.0-77.oe2403sp1.src.rpm"
+          },
+          {
+            "ProductID": "lwip-2.2.0-77",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "lwip-2.2.0-77.oe2403sp3.src.rpm"
+          },
+          {
+            "ProductID": "lwip-2.2.0-77",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "lwip-2.2.0-77.oe2403sp4.src.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "lwip-2.2.0-77",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "lwip-2.2.0-77.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "lwip-2.2.0-77",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "lwip-2.2.0-77.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "lwip-2.2.0-77",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "lwip-2.2.0-77.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "lwip-2.2.0-77",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "lwip-2.2.0-77.oe2403sp4.x86_64.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5949"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-87121"
+    },
+    {
+      "URL": "https://nvd.nist.gov/vuln/detail/CVE-2026-87121"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-112062",
+      "Note": "lwIP 2.2.0 through 2.2.1, fixed in commit ab2f69c, contains a stack out-of-bounds write vulnerability in mdns_handle_response that allows adjacent attackers to corrupt stack memory by sending mDNS responses with invalid domain names. Attackers on the local link can send multicast PTR answers with oversized RDLENGTH or SRV answers with RDLENGTH below 6 during a service search, overflowing a 256-byte stack buffer and crashing the device.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.9",
+        "Vector": "AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "lwip security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5949"
+      }
+    },
+    {
+      "CVE": "CVE-2026-119053",
+      "Note": "lwIP 2.0.0 through 2.2.1 built with the SNMP agent contains an out-of-bounds read vulnerability in snmp_pbuf_stream_writeto() that bounds copies by pbuf-\u003elen instead of remaining bytes. Remote unauthenticated attackers knowing the read community can send fragmented SNMP requests to receive adjacent receive-buffer or pool memory echoed in responses.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.3",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "lwip security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5949"
+      }
+    },
+    {
+      "CVE": "CVE-2026-147165",
+      "Note": "In lwIP, dhcp_recv() (src/core/ipv4/dhcp.c) binds a RENEWING or REBINDING DHCP ACK without restarting Address Conflict Detection (ACD). If the ACK carries a different yiaddr, the lease moves to the new address but ACD keeps defending the old one. An attacker on the same link who answers the renew with a new address (rogue DHCP server) and then sends two forged ARP replies for the old address within DEFEND_INTERVAL (10 s) makes ACD report a conflict for an address the device no longer uses. The device declines and drops its valid lease (address 0.0.0.0). This can be repeated on every lease, giving an adjacent-network denial of service. It is a logic bug with no memory corruption. ACD is enabled by default with DHCP (LWIP_DHCP_DOES_ACD_CHECK defaults to LWIP_DHCP).",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.3",
+        "Vector": "AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "lwip security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5949"
+      }
+    },
+    {
+      "CVE": "CVE-2026-147166",
+      "Note": "In lwIP, tcp_receive() (src/core/tcp_in.c) queues an out-of-order TCP segment on the ooseq queue without trimming it to the right edge of the receive window when TCP_QUEUE_OOSEQ is enabled (the default). A remote, unauthenticated attacker on an established connection can send one out-of-order segment whose payload ends one byte past the window edge, followed by in-order data. When the queued segment is merged, the code subtracts more than the remaining rcv_wnd. Builds with asserts abort ('tcp_receive: ooseq tcplen \u003e rcv_wnd'); release builds wrap rcv_wnd to about 65535 and advertise that window, so the attacker can push data past the real receive window and exhaust packet buffers. On a Raspberry Pi Pico 2 W running stock MicroPython 1.29 (lwIP 2.2.1, default TCP settings) with a listening socket that reads slowly or does not read, this took the whole network stack down until a hardware reset: no ICMP replies and no SYN-ACK to new connections.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "7.5",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "lwip security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5949"
+      }
+    },
+    {
+      "CVE": "CVE-2026-148995",
+      "Note": "In the lwIP MQTT client (src/apps/mqtt/mqtt.c), two places call an application request callback and then keep using the client object: mqtt_tcp_sent_cb() and mqtt_request_time_elapsed() (called from mqtt_cyclic_timer()). If the callback frees the client, a pattern the earlier fix for bug #68893 (commit f6137fbc) made supported, lwIP then reads and writes freed memory. That earlier fix guarded only the receive path. A malicious or compromised MQTT broker triggers the first site by TCP-acknowledging a QoS 0 PUBLISH and the second by withholding a SUBACK or PUBACK for MQTT_REQ_TIMEOUT (30 s). ASAN reports a heap-use-after-free write; release builds corrupt the heap silently. Requires an application that compiles in the optional MQTT client (src/apps/mqtt/mqtt.c, requiring LWIP_TCP and LWIP_CALLBACK_API) and frees the client inside a request callback. Code execution is not claimed.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "6.5",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "lwip security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5949"
+      }
+    },
+    {
+      "CVE": "CVE-2026-87121",
+      "Note": "lwIP TCP/IP Stack MQTT is vulnerable to an out-of-bounds write, which may allow an attacker to gain full code execution on the device.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Critical"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "9.8",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "lwip security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5949"
+      }
+    }
+  ]
+}

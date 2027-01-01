@@ -1,0 +1,291 @@
+{
+  "Title": "An update for mod_security is now available for openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5976",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "mod_security security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for mod_security is now available for openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "This software is also called Modsec,it is an open-source web application firewall. It is designed for Apache HTTP Server.ModSecurity is commonly deployed to provide protections against generic classed of vulnerabilities.The install of this package is easy and you can read the README.TXT for more information.\n\nSecurity Fix(es):\n\nModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. Prior to 2.9.15 and 3.0.17, the HttpsClient::download function in src/utils/https_client.cc sets libcurl CURLOPT_SSL_VERIFYHOST to 1 instead of the strict value 2L. Under adversary-in-the-middle and TLS interception conditions, this non-strict setting may weaken TLS peer identity validation and increase the risk of accepting a certificate for an unintended host. End-to-end exploitation is non-trivial in typical environments. This issue is fixed in versions 2.9.15 and 3.0.17.(CVE-2026-61813)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for mod_security is now available for master/openEuler-20.03-LTS-SP4/openEuler-22.03-LTS-SP4/openEuler-24.03-LTS-Next/openEuler-24.03-LTS-SP1/openEuler-24.03-LTS-SP3/openEuler-24.03-LTS-SP4.\n\nopenEuler Security has rated this update as having a security impact of low. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "Low",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "mod_security",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-22.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "openEuler-22.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "mod_security-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "mod_security-2.9.12-5.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debuginfo-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "mod_security-debuginfo-2.9.12-5.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debugsource-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "mod_security-debugsource-2.9.12-5.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "mod_security-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "mod_security-2.9.12-5.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debuginfo-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "mod_security-debuginfo-2.9.12-5.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debugsource-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "mod_security-debugsource-2.9.12-5.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "mod_security-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "mod_security-2.9.12-5.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debuginfo-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "mod_security-debuginfo-2.9.12-5.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debugsource-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "mod_security-debugsource-2.9.12-5.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "mod_security-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "mod_security-2.9.12-5.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debuginfo-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "mod_security-debuginfo-2.9.12-5.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debugsource-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "mod_security-debugsource-2.9.12-5.oe2403sp1.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "mod_security-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "mod_security-2.9.12-5.oe2403sp3.src.rpm"
+          },
+          {
+            "ProductID": "mod_security-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "mod_security-2.9.12-5.oe2403sp4.src.rpm"
+          },
+          {
+            "ProductID": "mod_security-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "mod_security-2.9.12-5.oe2203sp4.src.rpm"
+          },
+          {
+            "ProductID": "mod_security-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "mod_security-2.9.12-5.oe2403sp1.src.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "mod_security-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "mod_security-2.9.12-5.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debuginfo-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "mod_security-debuginfo-2.9.12-5.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debugsource-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "mod_security-debugsource-2.9.12-5.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "mod_security-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "mod_security-2.9.12-5.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debuginfo-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "mod_security-debuginfo-2.9.12-5.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debugsource-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "mod_security-debugsource-2.9.12-5.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "mod_security-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "mod_security-2.9.12-5.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debuginfo-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "mod_security-debuginfo-2.9.12-5.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debugsource-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "mod_security-debugsource-2.9.12-5.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "mod_security-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "mod_security-2.9.12-5.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debuginfo-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "mod_security-debuginfo-2.9.12-5.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "mod_security-debugsource-2.9.12-5",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "mod_security-debugsource-2.9.12-5.oe2403sp1.x86_64.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5976"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-61813"
+    },
+    {
+      "URL": "https://nvd.nist.gov/vuln/detail/CVE-2026-61813"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-61813",
+      "Note": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. Prior to 2.9.15 and 3.0.17, the HttpsClient::download function in src/utils/https_client.cc sets libcurl CURLOPT_SSL_VERIFYHOST to 1 instead of the strict value 2L. Under adversary-in-the-middle and TLS interception conditions, this non-strict setting may weaken TLS peer identity validation and increase the risk of accepting a certificate for an unintended host. End-to-end exploitation is non-trivial in typical environments. This issue is fixed in versions 2.9.15 and 3.0.17.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Low"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "3.7",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "mod_security security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5976"
+      }
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "Title": "An update for haproxy is now available for openEuler-24.03-LTS-SP4,openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5969",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "haproxy security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for haproxy is now available for openEuler-24.03-LTS-SP4,openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "HAProxy is a free, very fast and reliable solution offering high availability, load balancing, and proxying for TCP and HTTP-based applications. It is particularly suited for very high traffic web sites and powers quite a number of the world\u0026apos;s most visited ones.\n\nSecurity Fix(es):\n\nIn HAProxy 3.4 before 3.4.10 and 3.5 before 3.5.1, the HTTP/2 multiplexer (mux-h2) does not reject a HEADERS frame received on a stream that is already in an error state. A remote, unauthenticated client, or a server reached over an HTTP/2 backend connection, can use this to cause a denial of service. Earlier versions are impacted but do not appear to cause a denial of service.(CVE-2026-155440)\n\nIn HAProxy before 3.5.2, when the idle timeout of a QUIC connection expires while the multiplexer still holds the connection, a process crash can occur when the idle timer task is released but the ACK timer stays set. If an ACK frame is built afterwards, for example during retransmission or probing, HAProxy dereferences the idle timer task pointer, which is now NULL, and the process crashes. A remote client can trigger this under specific timing conditions, causing a denial of service. It affects HAProxy 2.8 before 2.8.35, 3.0 before 3.0.34, 3.2 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11 and 3.5 before 3.5.2.(CVE-2026-158573)\n\nIn HAProxy before 3.5.2, a QUIC listener can record the version negotiated by the client before the Initial TLS context for that version is allocated. A crash can occur: if the handshake is then aborted, for example because the client's initial_source_connection_id does not match, Initial packets received before the connection is released are processed with a NULL TLS context, which crashes the process. A remote, unauthenticated client can trigger this by winning a timing race, causing a denial of service. It affects HAProxy 2.8 before 2.8.35, 3.0 before 3.0.34, 3.2 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11 and 3.5 before 3.5.2.(CVE-2026-158614)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for haproxy is now available for master/openEuler-20.03-LTS-SP4/openEuler-22.03-LTS-SP4/openEuler-24.03-LTS-Next/openEuler-24.03-LTS-SP1/openEuler-24.03-LTS-SP3/openEuler-24.03-LTS-SP4.\n\nopenEuler Security has rated this update as having a security impact of high. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "High",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "haproxy",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "haproxy-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "haproxy-3.0.11-6.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "haproxy-debuginfo-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "haproxy-debuginfo-3.0.11-6.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "haproxy-debugsource-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "haproxy-debugsource-3.0.11-6.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "haproxy-2.9.5-16",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "haproxy-2.9.5-16.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "haproxy-debuginfo-2.9.5-16",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "haproxy-debuginfo-2.9.5-16.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "haproxy-debugsource-2.9.5-16",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "haproxy-debugsource-2.9.5-16.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "haproxy-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "haproxy-3.0.11-6.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "haproxy-debuginfo-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "haproxy-debuginfo-3.0.11-6.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "haproxy-debugsource-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "haproxy-debugsource-3.0.11-6.oe2403sp3.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "haproxy-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "haproxy-3.0.11-6.oe2403sp4.src.rpm"
+          },
+          {
+            "ProductID": "haproxy-2.9.5-16",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "haproxy-2.9.5-16.oe2403sp1.src.rpm"
+          },
+          {
+            "ProductID": "haproxy-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "haproxy-3.0.11-6.oe2403sp3.src.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "haproxy-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "haproxy-3.0.11-6.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "haproxy-debuginfo-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "haproxy-debuginfo-3.0.11-6.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "haproxy-debugsource-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "haproxy-debugsource-3.0.11-6.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "haproxy-2.9.5-16",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "haproxy-2.9.5-16.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "haproxy-debuginfo-2.9.5-16",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "haproxy-debuginfo-2.9.5-16.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "haproxy-debugsource-2.9.5-16",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "haproxy-debugsource-2.9.5-16.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "haproxy-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "haproxy-3.0.11-6.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "haproxy-debuginfo-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "haproxy-debuginfo-3.0.11-6.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "haproxy-debugsource-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "haproxy-debugsource-3.0.11-6.oe2403sp3.x86_64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "noarch",
+        "Productions": [
+          {
+            "ProductID": "haproxy-help-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "haproxy-help-3.0.11-6.oe2403sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "haproxy-help-2.9.5-16",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "haproxy-help-2.9.5-16.oe2403sp1.noarch.rpm"
+          },
+          {
+            "ProductID": "haproxy-help-3.0.11-6",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "haproxy-help-3.0.11-6.oe2403sp3.noarch.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5969"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-158614"
+    },
+    {
+      "URL": "https://app.opencve.io/cve/CVE-2026-158614"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-155440",
+      "Note": "In HAProxy 3.4 before 3.4.10 and 3.5 before 3.5.1, the HTTP/2 multiplexer (mux-h2) does not reject a HEADERS frame received on a stream that is already in an error state. A remote, unauthenticated client, or a server reached over an HTTP/2 backend connection, can use this to cause a denial of service. Earlier versions are impacted but do not appear to cause a denial of service.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "High"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "7.5",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "haproxy security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5969"
+      }
+    },
+    {
+      "CVE": "CVE-2026-158573",
+      "Note": "In HAProxy before 3.5.2, when the idle timeout of a QUIC connection expires while the multiplexer still holds the connection, a process crash can occur when the idle timer task is released but the ACK timer stays set. If an ACK frame is built afterwards, for example during retransmission or probing, HAProxy dereferences the idle timer task pointer, which is now NULL, and the process crashes. A remote client can trigger this under specific timing conditions, causing a denial of service. It affects HAProxy 2.8 before 2.8.35, 3.0 before 3.0.34, 3.2 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11 and 3.5 before 3.5.2.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.9",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "haproxy security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5969"
+      }
+    },
+    {
+      "CVE": "CVE-2026-158614",
+      "Note": "In HAProxy before 3.5.2, a QUIC listener can record the version negotiated by the client before the Initial TLS context for that version is allocated. A crash can occur: if the handshake is then aborted, for example because the client's initial_source_connection_id does not match, Initial packets received before the connection is released are processed with a NULL TLS context, which crashes the process. A remote, unauthenticated client can trigger this by winning a timing race, causing a denial of service. It affects HAProxy 2.8 before 2.8.35, 3.0 before 3.0.34, 3.2 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11 and 3.5 before 3.5.2.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.9",
+        "Vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "haproxy security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5969"
+      }
+    }
+  ]
+}

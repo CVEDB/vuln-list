@@ -1,0 +1,317 @@
+{
+  "Title": "An update for python-tornado is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5988",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "python-tornado security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for python-tornado is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed. By using non-blocking network I/O, Tornado can scale to tens of thousands of open connections, making it ideal for long polling, WebSockets, and other applications that require a long-lived connection to each user.\n\nSecurity Fix(es):\n\nTornado from 1.2.0 before 6.6.2 contains a denial of service vulnerability in tornado.escape.linkify that allows remote attackers to block the event loop by supplying long runs of hyphenated words. Attackers can submit untrusted text that applications pass to linkify, triggering quadratic regex backtracking in the protocol pattern and stalling all request processing for minutes.(CVE-2026-156149)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for python-tornado is now available for openEuler-24.03-LTS-SP1,openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4.\n\nopenEuler Security has rated this update as having a security impact of medium. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "Medium",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "python-tornado",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-22.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "openEuler-22.03-LTS-SP4"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "python-tornado-debuginfo-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "python-tornado-debuginfo-6.6.1-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debugsource-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "python-tornado-debugsource-6.6.1-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "python3-tornado-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "python3-tornado-6.6.1-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debuginfo-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "python-tornado-debuginfo-6.6.1-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debugsource-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "python-tornado-debugsource-6.6.1-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "python3-tornado-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "python3-tornado-6.6.1-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debuginfo-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "python-tornado-debuginfo-6.6.1-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debugsource-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "python-tornado-debugsource-6.6.1-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "python3-tornado-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "python3-tornado-6.6.1-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debuginfo-6.5.10-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "python-tornado-debuginfo-6.5.10-3.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debugsource-6.5.10-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "python-tornado-debugsource-6.5.10-3.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "python3-tornado-6.5.10-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "python3-tornado-6.5.10-3.oe2203sp4.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "python-tornado-debuginfo-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "python-tornado-debuginfo-6.6.1-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debugsource-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "python-tornado-debugsource-6.6.1-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "python3-tornado-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "python3-tornado-6.6.1-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debuginfo-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "python-tornado-debuginfo-6.6.1-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debugsource-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "python-tornado-debugsource-6.6.1-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "python3-tornado-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "python3-tornado-6.6.1-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debuginfo-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "python-tornado-debuginfo-6.6.1-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debugsource-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "python-tornado-debugsource-6.6.1-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "python3-tornado-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "python3-tornado-6.6.1-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debuginfo-6.5.10-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "python-tornado-debuginfo-6.5.10-3.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "python-tornado-debugsource-6.5.10-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "python-tornado-debugsource-6.5.10-3.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "python3-tornado-6.5.10-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "python3-tornado-6.5.10-3.oe2203sp4.x86_64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "noarch",
+        "Productions": [
+          {
+            "ProductID": "python-tornado-help-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "python-tornado-help-6.6.1-2.oe2403sp1.noarch.rpm"
+          },
+          {
+            "ProductID": "python-tornado-help-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "python-tornado-help-6.6.1-2.oe2403sp3.noarch.rpm"
+          },
+          {
+            "ProductID": "python-tornado-help-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "python-tornado-help-6.6.1-2.oe2403sp4.noarch.rpm"
+          },
+          {
+            "ProductID": "python-tornado-help-6.5.10-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "python-tornado-help-6.5.10-3.oe2203sp4.noarch.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "python-tornado-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "python-tornado-6.6.1-2.oe2403sp1.src.rpm"
+          },
+          {
+            "ProductID": "python-tornado-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "python-tornado-6.6.1-2.oe2403sp3.src.rpm"
+          },
+          {
+            "ProductID": "python-tornado-6.6.1-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "python-tornado-6.6.1-2.oe2403sp4.src.rpm"
+          },
+          {
+            "ProductID": "python-tornado-6.5.10-3",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "python-tornado-6.5.10-3.oe2203sp4.src.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5988"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-156149"
+    },
+    {
+      "URL": "https://github.com/tornadoweb/tornado/security/advisories/GHSA-f7gj-7hhr-3588"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-156149",
+      "Note": "Tornado from 1.2.0 before 6.6.2 contains a denial of service vulnerability in tornado.escape.linkify that allows remote attackers to block the event loop by supplying long runs of hyphenated words. Attackers can submit untrusted text that applications pass to linkify, triggering quadratic regex backtracking in the protocol pattern and stalling all request processing for minutes.",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP1",
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "5.3",
+        "Vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "python-tornado security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5988"
+      }
+    }
+  ]
+}

@@ -1,0 +1,571 @@
+{
+  "Title": "An update for zbar is now available for openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1",
+  "Type": "Security Advisory",
+  "Publisher": {
+    "ContactDetails": "openeuler-security@openeuler.org",
+    "IssuingAuthority": "openEuler security committee"
+  },
+  "Tracking": {
+    "ID": "openEuler-SA-2026-5954",
+    "Status": "Final",
+    "Version": "1.0",
+    "InitialReleaseDate": "2026-12-31",
+    "CurrentReleaseDate": "2026-12-31",
+    "Generator": {
+      "Engine": "openEuler SA Tool V1.0",
+      "Date": "2026-12-31"
+    },
+    "RevisionHistory": [
+      {
+        "Number": "1.0",
+        "Date": "2026-12-31",
+        "Description": "Initial"
+      }
+    ]
+  },
+  "Notes": [
+    {
+      "Text": "zbar security update",
+      "Title": "Synopsis",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for zbar is now available for openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1",
+      "Title": "Summary",
+      "Type": "General"
+    },
+    {
+      "Text": "A layered bar code scanning and decoding library. Supports EAN, UPC, Code 128, Code 39 and Interleaved 2 of 5. Includes applications for decoding captured bar code images and using a video device (e. g., webcam) as a bar code scanner.\n\nSecurity Fix(es):\n\nzbar barcode scanning library contains a 1-byte NUL out-of-bounds write vulnerability. When zbar parses specially crafted input data, a single-byte out-of-bounds write may occur, leading to memory corruption, process crash, and limited risk of code execution. zbar 0.23.93-10 in Debian trixie as well as the zbar version shipped in Debian bookworm are affected (flagged as a Minor issue by the distribution, no fix available yet).(CVE-2026-95516)",
+      "Title": "Description",
+      "Type": "General"
+    },
+    {
+      "Text": "An update for zbar is now available for openEuler-24.03-LTS-SP3,openEuler-24.03-LTS-SP4,openEuler-22.03-LTS-SP4,openEuler-24.03-LTS-SP1.\n\nopenEuler Security has rated this update as having a security impact of medium. A Common Vunlnerability Scoring System(CVSS)base score,which gives a detailed severity rating, is available for each vulnerability from the CVElink(s) in the References section.",
+      "Title": "Topic",
+      "Type": "General"
+    },
+    {
+      "Text": "Medium",
+      "Title": "Severity",
+      "Type": "General"
+    },
+    {
+      "Text": "zbar",
+      "Title": "Affected Component",
+      "Type": "General"
+    }
+  ],
+  "ProductTree": {
+    "Branches": [
+      {
+        "Type": "Product Name",
+        "Name": "openEuler",
+        "Productions": [
+          {
+            "ProductID": "openEuler-24.03-LTS-SP3",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "openEuler-24.03-LTS-SP3"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "openEuler-24.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-22.03-LTS-SP4",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "openEuler-22.03-LTS-SP4"
+          },
+          {
+            "ProductID": "openEuler-24.03-LTS-SP1",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "openEuler-24.03-LTS-SP1"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "aarch64",
+        "Productions": [
+          {
+            "ProductID": "python3-zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "python3-zbar-0.23.93-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-0.23.93-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-debuginfo-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-debuginfo-0.23.93-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-debugsource-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-debugsource-0.23.93-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-devel-0.23.93-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-gtk-0.23.93-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-gtk-devel-0.23.93-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-libs-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-libs-0.23.93-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-qt-0.23.93-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-qt-devel-0.23.93-2.oe2403sp3.aarch64.rpm"
+          },
+          {
+            "ProductID": "python3-zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "python3-zbar-0.23.93-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-0.23.93-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-debuginfo-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-debuginfo-0.23.93-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-debugsource-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-debugsource-0.23.93-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-devel-0.23.93-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-gtk-0.23.93-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-gtk-devel-0.23.93-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-libs-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-libs-0.23.93-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-qt-0.23.93-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-qt-devel-0.23.93-2.oe2403sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "python3-zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "python3-zbar-0.23.93-2.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-0.23.93-2.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-debuginfo-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-debuginfo-0.23.93-2.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-debugsource-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-debugsource-0.23.93-2.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-devel-0.23.93-2.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-gtk-0.23.93-2.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-gtk-devel-0.23.93-2.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-libs-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-libs-0.23.93-2.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-qt-0.23.93-2.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-qt-devel-0.23.93-2.oe2203sp4.aarch64.rpm"
+          },
+          {
+            "ProductID": "python3-zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "python3-zbar-0.23.93-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-0.23.93-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-debuginfo-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-debuginfo-0.23.93-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-debugsource-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-debugsource-0.23.93-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-devel-0.23.93-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-gtk-0.23.93-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-gtk-devel-0.23.93-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-libs-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-libs-0.23.93-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-qt-0.23.93-2.oe2403sp1.aarch64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-qt-devel-0.23.93-2.oe2403sp1.aarch64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "x86_64",
+        "Productions": [
+          {
+            "ProductID": "python3-zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "python3-zbar-0.23.93-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-0.23.93-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-debuginfo-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-debuginfo-0.23.93-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-debugsource-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-debugsource-0.23.93-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-devel-0.23.93-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-gtk-0.23.93-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-gtk-devel-0.23.93-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-libs-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-libs-0.23.93-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-qt-0.23.93-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-qt-devel-0.23.93-2.oe2403sp3.x86_64.rpm"
+          },
+          {
+            "ProductID": "python3-zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "python3-zbar-0.23.93-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-0.23.93-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-debuginfo-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-debuginfo-0.23.93-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-debugsource-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-debugsource-0.23.93-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-devel-0.23.93-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-gtk-0.23.93-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-gtk-devel-0.23.93-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-libs-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-libs-0.23.93-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-qt-0.23.93-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-qt-devel-0.23.93-2.oe2403sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "python3-zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "python3-zbar-0.23.93-2.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-0.23.93-2.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-debuginfo-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-debuginfo-0.23.93-2.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-debugsource-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-debugsource-0.23.93-2.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-devel-0.23.93-2.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-gtk-0.23.93-2.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-gtk-devel-0.23.93-2.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-libs-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-libs-0.23.93-2.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-qt-0.23.93-2.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-qt-devel-0.23.93-2.oe2203sp4.x86_64.rpm"
+          },
+          {
+            "ProductID": "python3-zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "python3-zbar-0.23.93-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-0.23.93-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-debuginfo-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-debuginfo-0.23.93-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-debugsource-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-debugsource-0.23.93-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-devel-0.23.93-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-gtk-0.23.93-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-gtk-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-gtk-devel-0.23.93-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-libs-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-libs-0.23.93-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-qt-0.23.93-2.oe2403sp1.x86_64.rpm"
+          },
+          {
+            "ProductID": "zbar-qt-devel-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-qt-devel-0.23.93-2.oe2403sp1.x86_64.rpm"
+          }
+        ]
+      },
+      {
+        "Type": "Package Arch",
+        "Name": "src",
+        "Productions": [
+          {
+            "ProductID": "zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP3",
+            "Text": "zbar-0.23.93-2.oe2403sp3.src.rpm"
+          },
+          {
+            "ProductID": "zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP4",
+            "Text": "zbar-0.23.93-2.oe2403sp4.src.rpm"
+          },
+          {
+            "ProductID": "zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:22.03-LTS-SP4",
+            "Text": "zbar-0.23.93-2.oe2203sp4.src.rpm"
+          },
+          {
+            "ProductID": "zbar-0.23.93-2",
+            "CPE": "cpe:/a:openEuler:openEuler:24.03-LTS-SP1",
+            "Text": "zbar-0.23.93-2.oe2403sp1.src.rpm"
+          }
+        ]
+      }
+    ]
+  },
+  "References": [
+    {
+      "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5954"
+    },
+    {
+      "URL": "https://www.openeuler.org/en/security/cve/detail/?cveId=CVE-2026-95516"
+    },
+    {
+      "URL": "https://access.redhat.com/security/cve/CVE-2026-95516"
+    }
+  ],
+  "Vulnerabilities": [
+    {
+      "CVE": "CVE-2026-95516",
+      "Note": "zbar barcode scanning library contains a 1-byte NUL out-of-bounds write vulnerability. When zbar parses specially crafted input data, a single-byte out-of-bounds write may occur, leading to memory corruption, process crash, and limited risk of code execution. zbar 0.23.93-10 in Debian trixie as well as the zbar version shipped in Debian bookworm are affected (flagged as a Minor issue by the distribution, no fix available yet).",
+      "ReleaseDate": "2026-12-31",
+      "Threats": [
+        {
+          "Type": "Impact",
+          "Severity": "Medium"
+        }
+      ],
+      "ProductStatuses": [
+        {
+          "Type": "Fixed",
+          "ProductID": [
+            "openEuler-24.03-LTS-SP3",
+            "openEuler-24.03-LTS-SP4",
+            "openEuler-22.03-LTS-SP4",
+            "openEuler-24.03-LTS-SP1"
+          ]
+        }
+      ],
+      "CVSSScoreSets": {
+        "BaseScore": "6.5",
+        "Vector": "AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+      },
+      "Remediations": {
+        "Type": "Vendor Fix",
+        "Description": "zbar security update",
+        "Date": "2026-12-31",
+        "URL": "https://www.openeuler.org/zh/security/security-bulletins/detail/?id=openEuler-SA-2026-5954"
+      }
+    }
+  ]
+}
