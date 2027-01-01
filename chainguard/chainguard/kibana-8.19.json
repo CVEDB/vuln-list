@@ -576,7 +576,8 @@
       "GHSA-v27q-xm59-5w47"
     ],
     "8.19.26-r11": [
-      "CVE-2026-162278"
+      "CVE-2026-162278",
+      "GHSA-2xrw-5p2q-h55j"
     ],
     "8.19.26-r2": [
       "CVE-2026-140009",
@@ -676,20 +677,24 @@
       "GHSA-98v3-7xjr-fg83",
       "GHSA-9hmx-4f52-v64x",
       "GHSA-9pfw-68pj-348w",
+      "GHSA-c2rc-mfgr-7g6v",
       "GHSA-ffhw-4r4q-5cwv",
       "GHSA-fv35-hr65-fh5c",
       "GHSA-gvrf-jx37-rjv5",
       "GHSA-hjrx-998g-jwmr",
+      "GHSA-hp5p-9wvv-f553",
       "GHSA-hqgx-p3r3-2cfg",
       "GHSA-jmj2-9c5q-vw73",
       "GHSA-mhqm-9wj8-w7r4",
       "GHSA-mpg7-vg3p-wc3m",
       "GHSA-p4w4-63wp-74wq",
       "GHSA-p96f-8xj2-g85p",
+      "GHSA-ph72-6qx5-m2gq",
       "GHSA-q375-c72j-q2hj",
       "GHSA-qm2x-gh7j-rqqf",
       "GHSA-qv2w-fc3h-pm27",
       "GHSA-rgjp-p5j7-w36x",
+      "GHSA-w4g8-mp59-hhc3",
       "GHSA-wpwg-r92p-fjjh",
       "GHSA-xm6h-2993-3ch9"
     ],
