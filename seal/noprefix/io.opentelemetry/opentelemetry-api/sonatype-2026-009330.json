@@ -30,6 +30,17 @@
               "fixed": "1.49.0+sp2"
             }
           ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.55.0+sp0"
+            },
+            {
+              "fixed": "1.55.0+sp2"
+            }
+          ]
         }
       ]
     }

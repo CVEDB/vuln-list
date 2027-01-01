@@ -1,0 +1,26 @@
+{
+  "id": "sonatype-2026-017361",
+  "modified": "2026-12-31T08:48:31.722099Z",
+  "published": "2026-12-07T00:00:00Z",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Seal:npm",
+        "name": "js-yaml"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.14.1-sp0"
+            },
+            {
+              "fixed": "3.14.1-sp5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

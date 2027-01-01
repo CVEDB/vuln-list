@@ -19,6 +19,17 @@
               "fixed": "3.1+sp999"
             }
           ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.13.0"
+            },
+            {
+              "fixed": "3.13.0+sp999"
+            }
+          ]
         }
       ]
     }

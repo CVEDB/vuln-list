@@ -38,6 +38,17 @@
               "fixed": "3.1+sp2"
             }
           ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.13.0+sp0"
+            },
+            {
+              "fixed": "3.13.0+sp2"
+            }
+          ]
         }
       ]
     }
