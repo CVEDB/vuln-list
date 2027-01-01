@@ -1,8 +1,7 @@
 {
   "id": "ECHO-f223-e4bf-2265",
-  "modified": "2026-11-12T08:00:07.582Z",
+  "modified": "2027-01-01T00:00:08.350Z",
   "published": "2026-06-18T13:06:21.000Z",
-  "withdrawn": "2026-11-12T08:00:07.582Z",
   "upstream": [
     "CVE-2026-55603",
     "GHSA-gcq2-9pq2-cxqm"
@@ -19,7 +18,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "3.0.4"
+            },
+            {
+              "fixed": "3.0.5+echo.1"
             }
           ]
         }

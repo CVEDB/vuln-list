@@ -1,0 +1,37 @@
+{
+  "id": "ECHO-e672-55e9-2902",
+  "modified": "2027-01-01T00:00:08.350Z",
+  "published": "2026-10-02T12:31:11.000Z",
+  "upstream": [
+    "CVE-2026-94634",
+    "GHSA-2gpw-mvhv-qq99"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Echo:PyPI",
+        "name": "thrift",
+        "purl": "pkg:pypi/thrift"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.16.0+echo.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://advisory.echohq.com/cve/CVE-2026-94634"
+    }
+  ]
+}

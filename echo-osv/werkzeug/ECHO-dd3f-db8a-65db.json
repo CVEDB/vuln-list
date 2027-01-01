@@ -1,6 +1,6 @@
 {
   "id": "ECHO-dd3f-db8a-65db",
-  "modified": "2026-11-12T08:00:07.582Z",
+  "modified": "2027-01-01T00:00:08.350Z",
   "published": "2024-05-06T14:21:27.000Z",
   "upstream": [
     "CVE-2024-34069",
@@ -21,7 +21,29 @@
               "introduced": "0"
             },
             {
+              "fixed": "2.2.3+echo.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.3"
+            },
+            {
               "fixed": "2.2.3+echo.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.8"
+            },
+            {
+              "fixed": "2.3.8+echo.1"
             }
           ]
         }

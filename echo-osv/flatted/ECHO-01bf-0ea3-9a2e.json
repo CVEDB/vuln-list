@@ -1,0 +1,40 @@
+{
+  "id": "ECHO-01bf-0ea3-9a2e",
+  "modified": "2026-12-31T11:10:52.127Z",
+  "published": "2026-12-31T11:10:52.127Z",
+  "upstream": [
+    "GHSA-rpvg-j7px-h4mj"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Echo:npm",
+        "name": "flatted",
+        "purl": "pkg:npm/flatted"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.2.9+echo.3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://advisory.echohq.com/cve/GHSA-rpvg-j7px-h4mj"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/WebReflection/flatted/security/advisories/GHSA-rpvg-j7px-h4mj"
+    }
+  ]
+}

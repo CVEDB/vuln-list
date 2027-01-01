@@ -1,6 +1,6 @@
 {
   "id": "ECHO-b006-ce38-3232",
-  "modified": "2026-12-14T10:23:38.867Z",
+  "modified": "2027-01-01T00:00:08.350Z",
   "published": "2026-12-01T18:41:09.000Z",
   "upstream": [
     "CVE-2026-140102",
@@ -22,6 +22,17 @@
             },
             {
               "fixed": "2.0.6+echo.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0-beta.0"
+            },
+            {
+              "fixed": "3.0.5+echo.1"
             }
           ]
         }

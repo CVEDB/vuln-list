@@ -1,0 +1,41 @@
+{
+  "id": "ECHO-31ae-0b58-8380",
+  "modified": "2026-12-31T14:38:39.969Z",
+  "published": "2026-12-29T23:35:34.000Z",
+  "upstream": [
+    "CVE-2026-161288",
+    "GHSA-v534-89xw-5wvm"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Echo:npm",
+        "name": "node-forge",
+        "purl": "pkg:npm/node-forge"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.4.3"
+            },
+            {
+              "fixed": "1.4.3+echo.5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://advisory.echohq.com/cve/CVE-2026-161288"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-v534-89xw-5wvm"
+    }
+  ]
+}

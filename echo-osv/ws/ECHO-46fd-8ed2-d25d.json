@@ -1,0 +1,74 @@
+{
+  "id": "ECHO-46fd-8ed2-d25d",
+  "modified": "2026-12-31T10:19:55.666Z",
+  "published": "2026-12-31T00:19:33.000Z",
+  "upstream": [
+    "CVE-2026-162251",
+    "GHSA-25qv-j4h4-x525"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Echo:npm",
+        "name": "ws",
+        "purl": "pkg:npm/ws"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.0"
+            },
+            {
+              "fixed": "5.2.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "fixed": "6.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "fixed": "7.5.16"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "fixed": "8.20.0+echo.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://advisory.echohq.com/cve/CVE-2026-162251"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/advisories/GHSA-25qv-j4h4-x525"
+    }
+  ]
+}

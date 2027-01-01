@@ -1,6 +1,6 @@
 {
   "id": "ECHO-8e26-db60-c931",
-  "modified": "2026-12-27T12:46:19.150Z",
+  "modified": "2027-01-01T00:00:08.350Z",
   "published": "2026-12-15T18:34:29.000Z",
   "upstream": [
     "CVE-2026-135329",
@@ -440,6 +440,92 @@
             },
             {
               "fixed": "10.1.53+echo.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Echo:Maven",
+        "name": "org.apache.tomcat:tomcat-coyote",
+        "purl": "pkg:maven/org.apache.tomcat/tomcat-coyote"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.0.0-M1"
+            },
+            {
+              "fixed": "11.0.26+echo.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.0-M1"
+            },
+            {
+              "fixed": "10.1.60+echo.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.0.M1"
+            },
+            {
+              "fixed": "9.0.122+echo.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.5.0"
+            },
+            {
+              "fixed": "9.0.122+echo.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.55"
+            },
+            {
+              "fixed": "9.0.122+echo.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.61"
+            },
+            {
+              "fixed": "10.1.61+echo.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.0.27"
+            },
+            {
+              "fixed": "11.0.27+echo.2"
             }
           ]
         }

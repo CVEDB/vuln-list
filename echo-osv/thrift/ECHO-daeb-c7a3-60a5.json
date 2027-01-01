@@ -1,0 +1,37 @@
+{
+  "id": "ECHO-daeb-c7a3-60a5",
+  "modified": "2027-01-01T00:00:08.350Z",
+  "published": "2026-10-02T15:31:23.000Z",
+  "upstream": [
+    "CVE-2026-66858",
+    "GHSA-hfqq-j57v-2292"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Echo:PyPI",
+        "name": "thrift",
+        "purl": "pkg:pypi/thrift"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.16.0+echo.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://advisory.echohq.com/cve/CVE-2026-66858"
+    }
+  ]
+}

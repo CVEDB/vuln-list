@@ -1,6 +1,6 @@
 {
   "id": "ECHO-7be0-90cb-c9b4",
-  "modified": "2026-12-23T00:00:06.988Z",
+  "modified": "2027-01-01T00:00:08.350Z",
   "published": "2026-11-20T00:31:32.000Z",
   "upstream": [
     "CVE-2026-118028",
@@ -316,7 +316,7 @@
               "introduced": "11.0.0-M18"
             },
             {
-              "fixed": "11.0.26+echo.1.frntr.1"
+              "fixed": "11.0.26+echo.2"
             }
           ]
         },
@@ -327,7 +327,7 @@
               "introduced": "10.1.20"
             },
             {
-              "fixed": "10.1.60+echo.1.frntr.1"
+              "fixed": "10.1.60+echo.2"
             }
           ]
         },
@@ -338,7 +338,7 @@
               "introduced": "9.0.87"
             },
             {
-              "fixed": "9.0.122+echo.1.frntr.1"
+              "fixed": "9.0.122+echo.2"
             }
           ]
         },
@@ -347,6 +347,17 @@
           "events": [
             {
               "introduced": "8.5.100"
+            },
+            {
+              "fixed": "9.0.122+echo.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.122"
             },
             {
               "fixed": "9.0.122+echo.1.frntr.1"
@@ -368,10 +379,54 @@
           "type": "ECOSYSTEM",
           "events": [
             {
+              "introduced": "10.1.60"
+            },
+            {
+              "fixed": "10.1.60+echo.1.frntr.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.61"
+            },
+            {
+              "fixed": "10.1.61+echo.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
               "introduced": "10.1.61"
             },
             {
               "fixed": "10.1.61+echo.1.frntr.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.0.26"
+            },
+            {
+              "fixed": "11.0.26+echo.1.frntr.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.0.27"
+            },
+            {
+              "fixed": "11.0.27+echo.2"
             }
           ]
         },

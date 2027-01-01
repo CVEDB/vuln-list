@@ -1,0 +1,49 @@
+{
+  "id": "ECHO-3d89-552a-7034",
+  "modified": "2026-12-31T15:04:39.990Z",
+  "published": "2026-10-20T15:31:24.000Z",
+  "upstream": [
+    "CVE-2026-80353",
+    "GHSA-wv4g-r8pf-3wmw"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Echo:Maven",
+        "name": "org.apache.tomcat:tomcat-coyote",
+        "purl": "pkg:maven/org.apache.tomcat/tomcat-coyote"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.47"
+            },
+            {
+              "fixed": "9.0.122+echo.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://advisory.echohq.com/cve/CVE-2026-80353"
+    },
+    {
+      "type": "WEB",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80353"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/tr0q87qwvs80p9hc53tkwpzvnx0ywftr"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/advisories/GHSA-wv4g-r8pf-3wmw"
+    }
+  ]
+}

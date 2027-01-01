@@ -1,0 +1,56 @@
+{
+  "id": "ECHO-a588-2500-6d4c",
+  "modified": "2026-12-31T15:09:56.911Z",
+  "published": "2026-12-09T09:18:15.747Z",
+  "upstream": [
+    "CVE-2026-147406"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Echo:Maven",
+        "name": "io.netty:netty-transport-classes-kqueue",
+        "purl": "pkg:maven/io.netty/netty-transport-classes-kqueue"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.1.110.Final+echo.8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://advisory.echohq.com/cve/CVE-2026-147406"
+    },
+    {
+      "type": "WEB",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147406"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:120604"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147406"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2593147"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/netty/netty/security/advisories/GHSA-4vvp-q6m9-pw5v"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "id": "ECHO-7566-8d1c-396e",
-  "modified": "2026-12-28T00:00:09.385Z",
+  "modified": "2027-01-01T00:00:08.350Z",
   "published": "2026-11-20T00:31:32.000Z",
   "upstream": [
     "CVE-2026-117517",
@@ -330,6 +330,70 @@
             },
             {
               "fixed": "10.1.43+echo.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Echo:Maven",
+        "name": "org.apache.tomcat:tomcat-catalina",
+        "purl": "pkg:maven/org.apache.tomcat/tomcat-catalina"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.0.19"
+            },
+            {
+              "fixed": "11.0.26+echo.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.53"
+            },
+            {
+              "fixed": "10.1.60+echo.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.116"
+            },
+            {
+              "fixed": "9.0.122+echo.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.61"
+            },
+            {
+              "fixed": "10.1.61+echo.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.0.27"
+            },
+            {
+              "fixed": "11.0.27+echo.2"
             }
           ]
         }

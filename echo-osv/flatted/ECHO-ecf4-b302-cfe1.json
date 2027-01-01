@@ -1,0 +1,40 @@
+{
+  "id": "ECHO-ecf4-b302-cfe1",
+  "modified": "2026-12-31T11:10:52.127Z",
+  "published": "2026-12-31T11:10:52.127Z",
+  "upstream": [
+    "GHSA-362p-2g6x-jgj9"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Echo:npm",
+        "name": "flatted",
+        "purl": "pkg:npm/flatted"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.2.9+echo.3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://advisory.echohq.com/cve/GHSA-362p-2g6x-jgj9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/WebReflection/flatted/security/advisories/GHSA-362p-2g6x-jgj9"
+    }
+  ]
+}

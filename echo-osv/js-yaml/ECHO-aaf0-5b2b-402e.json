@@ -1,0 +1,52 @@
+{
+  "id": "ECHO-aaf0-5b2b-402e",
+  "modified": "2026-12-31T10:53:54.510Z",
+  "published": "2026-12-30T21:02:36.000Z",
+  "upstream": [
+    "CVE-2026-162278",
+    "GHSA-2xrw-5p2q-h55j"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Echo:npm",
+        "name": "js-yaml",
+        "purl": "pkg:npm/js-yaml"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.15.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.1.0+echo.3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://advisory.echohq.com/cve/CVE-2026-162278"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nodeca/js-yaml/security/advisories/GHSA-2xrw-5p2q-h55j"
+    }
+  ]
+}

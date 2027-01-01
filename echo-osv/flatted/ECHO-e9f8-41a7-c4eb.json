@@ -1,6 +1,6 @@
 {
   "id": "ECHO-e9f8-41a7-c4eb",
-  "modified": "2026-12-08T15:27:37.473Z",
+  "modified": "2027-01-01T00:00:08.350Z",
   "published": "2026-03-13T15:40:42.000Z",
   "upstream": [
     "CVE-2026-32141",
@@ -22,6 +22,17 @@
             },
             {
               "fixed": "3.2.9+echo.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.3.1"
+            },
+            {
+              "fixed": "3.3.1+echo.1"
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
   "id": "ECHO-f13d-9827-78ea",
-  "modified": "2026-12-14T10:25:39.916Z",
+  "modified": "2027-01-01T00:00:08.350Z",
   "published": "2026-09-01T16:41:54.000Z",
   "upstream": [
     "CVE-2026-73088",
@@ -33,6 +33,28 @@
             },
             {
               "fixed": "4.22.2+echo.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.23.0"
+            },
+            {
+              "fixed": "4.23.0+echo.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.24.0"
+            },
+            {
+              "fixed": "4.24.0+echo.1"
             }
           ]
         }

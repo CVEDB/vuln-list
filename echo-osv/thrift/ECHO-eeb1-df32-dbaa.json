@@ -1,8 +1,8 @@
 {
   "id": "ECHO-eeb1-df32-dbaa",
-  "modified": "2026-12-31T00:00:09.520Z",
+  "modified": "2027-01-01T00:00:08.350Z",
   "published": "2026-10-02T12:31:17.000Z",
-  "withdrawn": "2026-12-31T00:00:09.520Z",
+  "withdrawn": "2027-01-01T00:00:08.350Z",
   "upstream": [
     "CVE-2026-85087",
     "GHSA-3c88-xfrx-v3f7"
@@ -21,6 +21,9 @@
           "events": [
             {
               "introduced": "0"
+            },
+            {
+              "fixed": "0.16.0+echo.1"
             }
           ]
         }

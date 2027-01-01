@@ -1,6 +1,6 @@
 {
   "id": "ECHO-4a22-5aaf-bfc0",
-  "modified": "2026-12-29T20:47:08.487Z",
+  "modified": "2027-01-01T00:00:08.350Z",
   "published": "2026-12-02T09:30:32.000Z",
   "upstream": [
     "CVE-2026-59393",
@@ -21,7 +21,7 @@
               "introduced": "6.1.0"
             },
             {
-              "fixed": "6.1.6+echo.2"
+              "fixed": "6.1.4+echo.2"
             }
           ]
         },
@@ -55,6 +55,17 @@
             },
             {
               "fixed": "5.2.27.RELEASE"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.1.6"
+            },
+            {
+              "fixed": "6.1.6+echo.2"
             }
           ]
         }

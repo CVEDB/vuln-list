@@ -1,0 +1,52 @@
+{
+  "id": "ECHO-9899-2648-b426",
+  "modified": "2026-12-31T10:07:06.196Z",
+  "published": "2026-12-01T18:15:48.000Z",
+  "upstream": [
+    "CVE-2026-140103",
+    "GHSA-vp89-2qrg-8fwc"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Echo:npm",
+        "name": "http-proxy-middleware",
+        "purl": "pkg:npm/http-proxy-middleware"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.5"
+            },
+            {
+              "fixed": "3.0.5+echo.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.9"
+            },
+            {
+              "fixed": "3.0.5+echo.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://advisory.echohq.com/cve/CVE-2026-140103"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chimurai/http-proxy-middleware/security/advisories/GHSA-vp89-2qrg-8fwc"
+    }
+  ]
+}

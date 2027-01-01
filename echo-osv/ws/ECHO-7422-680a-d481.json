@@ -1,10 +1,10 @@
 {
-  "id": "ECHO-eab2-b47c-5b09",
-  "modified": "2026-12-15T15:34:15.961Z",
-  "published": "2026-12-30T21:17:40.000Z",
+  "id": "ECHO-7422-680a-d481",
+  "modified": "2026-12-31T11:24:09.461Z",
+  "published": "2026-12-30T21:10:48.000Z",
   "upstream": [
-    "GHSA-w7p6-25gg-jppr",
-    "CVE-2026-162252"
+    "CVE-2026-162253",
+    "GHSA-rx28-c24h-x234"
   ],
   "affected": [
     {
@@ -18,7 +18,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "5.0.0"
+              "introduced": "0"
             },
             {
               "fixed": "5.2.9"
@@ -66,6 +66,17 @@
             },
             {
               "fixed": "8.5.0+echo.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.16.0"
+            },
+            {
+              "fixed": "8.16.0+echo.3"
             }
           ]
         },
@@ -130,51 +141,7 @@
   "references": [
     {
       "type": "WEB",
-      "url": "https://advisory.echohq.com/cve/GHSA-w7p6-25gg-jppr"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/websockets/ws/security/advisories/GHSA-w7p6-25gg-jppr"
-    },
-    {
-      "type": "WEB",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162252"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/websockets/ws/commit/3f52e49b796ea15af56bccfd0016e4c694477c19"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/websockets/ws/commit/68827a9ff3419af6e4da7f6cdabd0f3adabfb462"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/websockets/ws/commit/8921bb52117ba14421562fb44834028cd2bc2d5c"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/websockets/ws/commit/a0085f72019cc0645edb55d787a57b170626ead4"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/websockets/ws/releases/tag/5.2.9"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/websockets/ws/releases/tag/6.2.8"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/websockets/ws/releases/tag/7.5.15"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/websockets/ws/releases/tag/8.23.2"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/advisories/GHSA-w7p6-25gg-jppr"
+      "url": "https://advisory.echohq.com/cve/CVE-2026-162253"
     }
   ]
 }

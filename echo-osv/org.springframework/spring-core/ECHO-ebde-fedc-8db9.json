@@ -1,13 +1,13 @@
 {
   "id": "ECHO-ebde-fedc-8db9",
-  "modified": "2026-12-30T00:00:09.385Z",
+  "modified": "2027-01-01T00:00:08.350Z",
   "published": "2026-08-27T06:31:34.000Z",
-  "withdrawn": "2026-12-30T00:00:09.385Z",
+  "withdrawn": "2027-01-01T00:00:08.350Z",
   "upstream": [
     "CVE-2026-47891",
     "GHSA-7p67-m4j8-h4vx"
   ],
-  "summary": "The fixed code (Jaxb2Helper, Jaxb2XmlDecoder and XmlEventDecoder) ships in spring-web, not in\nspring-core. Fixed by patches/CVE-2026-47891.patch.\n",
+  "summary": "The fixed code (Jaxb2XmlDecoder and XmlEventDecoder) ships in spring-web, not in spring-core or\nspring-webflux. Fixed by patches/CVE-2026-47891.patch.",
   "affected": [
     {
       "package": {
@@ -23,7 +23,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "6.1.6+echo.1"
+              "fixed": "6.1.4+echo.2"
             }
           ]
         }
@@ -63,7 +63,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "6.1.6+echo.1"
+              "fixed": "6.1.4+echo.2"
             }
           ]
         }

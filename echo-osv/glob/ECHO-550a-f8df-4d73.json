@@ -1,0 +1,41 @@
+{
+  "id": "ECHO-550a-f8df-4d73",
+  "modified": "2026-12-31T09:09:53.848Z",
+  "published": "2026-12-30T21:25:41.000Z",
+  "upstream": [
+    "CVE-2026-162270",
+    "GHSA-ph72-6qx5-m2gq"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Echo:npm",
+        "name": "glob",
+        "purl": "pkg:npm/glob"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.4.0"
+            },
+            {
+              "fixed": "13.0.7+echo.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://advisory.echohq.com/cve/CVE-2026-162270"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/isaacs/node-glob/security/advisories/GHSA-ph72-6qx5-m2gq"
+    }
+  ]
+}
