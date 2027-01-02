@@ -1,0 +1,41 @@
+{
+  "id": "ECHO-1ec4-ee8e-5edb",
+  "modified": "2027-01-01T12:13:47.204Z",
+  "published": "2026-12-31T00:30:44.000Z",
+  "upstream": [
+    "CVE-2026-162268",
+    "GHSA-w4g8-mp59-hhc3"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Echo:npm",
+        "name": "glob",
+        "purl": "pkg:npm/glob"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.2.0"
+            },
+            {
+              "fixed": "13.0.7+echo.3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://advisory.echohq.com/cve/CVE-2026-162268"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/isaacs/node-glob/security/advisories/GHSA-w4g8-mp59-hhc3"
+    }
+  ]
+}
